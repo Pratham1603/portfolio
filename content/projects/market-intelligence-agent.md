@@ -7,7 +7,7 @@ highlight: "Multi-Agent Research | LangGraph, Gemini, Context.dev & Laya AI"
 image: "/images/projects/market-intelligence-agent.png"
 status: "active"
 label: "Website"
-link: "https://market-intelligence-agent-vert.vercel.app/"
+link: "https://market-intelligence-agent-vert.vercel.app"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603/market-intelligence-agent/"
 tags: ["AI Agents", "GenAI", "Production", "Built from Scratch"]

@@ -64,8 +64,7 @@ const ProjectCard = ({
   };
 
   return (
-    <Link
-      href={`/projects/${slug}`}
+    <div
       className="block h-full"
       onMouseEnter={handleMouseEnter}
     >
@@ -78,8 +77,14 @@ const ProjectCard = ({
         <motion.div
           whileHover={{ y: -3 }}
           transition={{ duration: 0.2 }}
-          className="group flex flex-col justify-between rounded-2xl bg-neutral-200 dark:bg-[#121215] border border-neutral-300/70 dark:border-neutral-800 p-2.5 sm:p-3 hover:shadow-lg hover:border-neutral-400 dark:hover:border-neutral-700 transition-all cursor-pointer h-full"
+          className="relative group flex flex-col justify-between rounded-2xl bg-neutral-200 dark:bg-[#121215] border border-neutral-300/70 dark:border-neutral-800 p-2.5 sm:p-3 hover:shadow-lg hover:border-neutral-400 dark:hover:border-neutral-700 transition-all cursor-pointer h-full"
         >
+          <Link
+            href={`/projects/${slug}`}
+            aria-label={title}
+            className="absolute inset-0 z-10 rounded-2xl"
+          />
+
           {/* Framed Image Container (Inner Rectangle) */}
           <div className="relative w-full aspect-[16/9] overflow-hidden rounded-xl bg-neutral-100 dark:bg-[#18181c] border border-neutral-300/40 dark:border-neutral-800">
             {image ? (
@@ -119,33 +124,29 @@ const ProjectCard = ({
             <div className="space-y-3 pt-1">
               {/* Action Buttons & Status */}
               <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-2 flex-wrap z-20">
+                <div className="relative flex items-center gap-2 flex-wrap z-20">
                   {link && (
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        window.open(link, "_blank", "noopener,noreferrer");
-                      }}
+                    <a
+                      href={link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
                       className="inline-flex items-center gap-1.5 px-3 py-1 bg-neutral-900 hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-neutral-200 text-white text-xs font-medium rounded-md shadow-xs transition-colors cursor-pointer"
                     >
                       {label || "Website"}
-                    </button>
+                    </a>
                   )}
 
                   {secondaryLink && secondaryLabel && (
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        window.open(secondaryLink, "_blank", "noopener,noreferrer");
-                      }}
+                    <a
+                      href={secondaryLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
                       className="inline-flex items-center gap-1.5 px-3 py-1 bg-neutral-900 hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-neutral-200 text-white text-xs font-medium rounded-md shadow-xs transition-colors cursor-pointer"
                     >
                       {secondaryLabel}
-                    </button>
+                    </a>
                   )}
                 </div>
 
@@ -179,7 +180,7 @@ const ProjectCard = ({
           </div>
         </motion.div>
       </FollowerPointerCard>
-    </Link>
+    </div>
   );
 };
 
