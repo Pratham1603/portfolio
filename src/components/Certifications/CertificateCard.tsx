@@ -31,13 +31,8 @@ const CertificateCard = ({ item, index = 0 }: CertificateCardProps) => {
   const {
     title,
     issuer,
-    issueDate,
     credentialUrl,
-    credentialId,
     image,
-    skills = [],
-    description,
-    status = "Verified",
   } = item;
 
   const [hoverText, setHoverText] = useState(
@@ -100,58 +95,16 @@ const CertificateCard = ({ item, index = 0 }: CertificateCardProps) => {
             </p>
           </div>
 
-          <div className="space-y-3 pt-1">
-            {/* Action Buttons & Status */}
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 flex-wrap z-20">
-                {credentialUrl && (
-                  <span
-                    className="inline-flex items-center gap-1.5 px-3 py-1 bg-neutral-900 group-hover:bg-neutral-800 dark:bg-white dark:text-black dark:group-hover:bg-neutral-200 text-white text-xs font-medium rounded-md shadow-xs transition-colors"
-                  >
-                    <span>{credentialUrl.endsWith('.jpg') || credentialUrl.endsWith('.png') ? "View Certificate" : "Verify"}</span>
-                    <ExternalLink size={12} />
-                  </span>
-                )}
-              </div>
-
-              <div className="flex items-center gap-1.5 shrink-0">
-                {status && (
-                  <span
-                    className={`text-[11px] font-medium px-2.5 py-0.5 rounded-full shrink-0 ${
-                      status === "Rank 1"
-                        ? "bg-amber-100 dark:bg-amber-950/60 text-amber-900 dark:text-amber-300 border border-amber-300 dark:border-amber-800/80 font-semibold"
-                        : status === "Podium" || status === "3rd Place"
-                        ? "bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-300/80 dark:border-amber-800/80 font-semibold"
-                        : status === "Verified"
-                        ? "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300/50 dark:border-emerald-800/80"
-                        : "bg-white dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 border border-transparent dark:border-neutral-700"
-                    }`}
-                  >
-                    {status}
-                  </span>
-                )}
-                {issueDate && (
-                  <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full shrink-0 bg-white dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 border border-transparent dark:border-neutral-700">
-                    {issueDate}
-                  </span>
-                )}
-              </div>
+          {credentialUrl && (
+            <div className="pt-1">
+              <span
+                className="inline-flex items-center gap-1.5 px-3 py-1 bg-neutral-900 group-hover:bg-neutral-800 dark:bg-white dark:text-black dark:group-hover:bg-neutral-200 text-white text-xs font-medium rounded-md shadow-xs transition-colors"
+              >
+                <span>{credentialUrl.endsWith('.jpg') || credentialUrl.endsWith('.png') ? "View Certificate" : "Verify"}</span>
+                <ExternalLink size={12} />
+              </span>
             </div>
-
-            {/* Skills / Tags (limited to 3) */}
-            {skills && skills.length > 0 && (
-              <div className="flex flex-wrap gap-1.5 pt-0.5">
-                {skills.slice(0, 3).map((skill) => (
-                  <span
-                    key={skill}
-                    className="bg-white dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-transparent dark:border-neutral-700 text-xs px-2.5 py-0.5 rounded-full font-medium shadow-2xs"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            )}
-          </div>
+          )}
         </div>
       </motion.div>
     </FollowerPointerCard>
