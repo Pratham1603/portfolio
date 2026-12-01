@@ -6,10 +6,10 @@ import { Search } from 'lucide-react';
 const CATEGORIES = [
   "All",
   "AI Agents",
-  "RAG",
-  "GenAI",
-  "Production",
-  "Built from Scratch",
+  "Context & RAG",
+  "Protocol and Infrastructure",
+  "Automation and Workflow",
+  "Security and Evaluation",
 ] as const;
 type Category = typeof CATEGORIES[number];
 

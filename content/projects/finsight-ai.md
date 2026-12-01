@@ -10,8 +10,8 @@ label: "Website"
 link: "https://github.com/Pratham1603"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603"
-tags: ["RAG", "GenAI", "AI Agents", "Built from Scratch", "FastAPI"]
-category: "RAG"
+tags: ["Context & RAG", "AI Agents", "Security and Evaluation", "FastAPI"]
+category: "Context & RAG"
 featured: false
 published: true
 ---

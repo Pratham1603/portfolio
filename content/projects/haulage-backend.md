@@ -10,8 +10,8 @@ label: "Website"
 link: "https://github.com/Pratham1603/haulage-backend-2026"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603/haulage-backend-2026"
-tags: ["AI Agents", "Production", "Built from Scratch", "RAG", "FastAPI"]
-category: "Production"
+tags: ["Protocol and Infrastructure", "Automation and Workflow", "AI Agents", "Context & RAG", "FastAPI"]
+category: "Protocol and Infrastructure"
 featured: true
 published: true
 github: "https://github.com/Pratham1603/haulage-backend-2026"

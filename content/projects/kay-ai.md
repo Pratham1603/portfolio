@@ -8,8 +8,8 @@ image: "/images/projects/kay-ai.png"
 status: "active"
 label: "Visit"
 link: "https://kay.ai"
-tags: ["AI Agents", "GenAI", "Production"]
-category: "AI Agents"
+tags: ["AI Agents", "Automation and Workflow"]
+category: "Automation and Workflow"
 featured: true
 published: true
 ---

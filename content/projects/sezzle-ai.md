@@ -10,7 +10,7 @@ label: "Website"
 link: "https://sezzle-ai-customer-support-agent.vercel.app/"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603/sezzle-ai-customer-support-agent"
-tags: ["AI Agents", "RAG", "GenAI", "Production", "Built from Scratch"]
+tags: ["AI Agents", "Context & RAG", "Security and Evaluation", "Automation and Workflow"]
 techStack: ["FastAPI", "Pinecone", "LangChain", "Groq LLaMA 3.3 70B", "React 19", "Streamlit", "Docker"]
 category: "AI Agents"
 featured: true

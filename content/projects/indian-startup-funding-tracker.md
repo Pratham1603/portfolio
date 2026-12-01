@@ -10,9 +10,9 @@ label: "Github"
 link: "https://github.com/Pratham1603/indian-startup-funding-tracker"
 secondaryLabel: "Dashboard"
 secondaryLink: "https://github.com/Pratham1603/indian-startup-funding-tracker"
-tags: ["Built from Scratch", "Production", "Python", "Streamlit", "Plotly"]
+tags: ["Automation and Workflow", "Context & RAG", "Python", "Streamlit"]
 techStack: ["Python", "Streamlit", "Pandas", "Plotly", "RapidFuzz"]
-category: "Built from Scratch"
+category: "Automation and Workflow"
 featured: true
 published: true
 github: "https://github.com/Pratham1603/indian-startup-funding-tracker"

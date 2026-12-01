@@ -10,8 +10,8 @@ label: "Website"
 link: "https://github.com/Pratham1603"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603"
-tags: ["Built from Scratch", "GenAI", "Computer Vision", "Python"]
-category: "Built from Scratch"
+tags: ["Automation and Workflow", "Security and Evaluation", "Computer Vision", "Python"]
+category: "Automation and Workflow"
 featured: false
 published: true
 ---

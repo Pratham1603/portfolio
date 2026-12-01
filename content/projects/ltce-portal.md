@@ -10,8 +10,8 @@ label: "Visit"
 link: "https://github.com/Pratham1603"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603"
-tags: ["Production", "Built from Scratch", "FastAPI", "MySQL", "Web"]
-category: "Built from Scratch"
+tags: ["Protocol and Infrastructure", "Automation and Workflow", "FastAPI", "MySQL"]
+category: "Protocol and Infrastructure"
 featured: false
 published: true
 ---

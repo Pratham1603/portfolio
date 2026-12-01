@@ -10,8 +10,8 @@ label: "Website"
 link: "https://fetchbean.com"
 secondaryLabel: "Docs"
 secondaryLink: "https://docs.fetchbean.com"
-tags: ["AI Agents", "GenAI", "Production", "API", "Infrastructure"]
-category: "AI Agents"
+tags: ["Protocol and Infrastructure", "AI Agents", "Automation and Workflow", "MCP", "API"]
+category: "Protocol and Infrastructure"
 featured: true
 published: true
 ---
