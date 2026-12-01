@@ -10,7 +10,7 @@ label: "Website"
 link: "https://market-intelligence-agent-vert.vercel.app"
 secondaryLabel: "Github"
 secondaryLink: "https://github.com/Pratham1603/market-intelligence-agent/"
-tags: ["AI Agents", "Context & RAG", "Security and Evaluation", "Automation and Workflow"]
+tags: ["AI Agents", "Context.dev", "Laya API", "Langfuse"]
 techStack: ["Next.js 15", "React 19", "FastAPI", "LangGraph", "Google Gemini", "Context.dev", "Laya AI", "Firebase", "Langfuse"]
 category: "AI Agents"
 featured: true
