@@ -4,6 +4,10 @@ import { siteConfig } from "@/config/site.config";
 import certificationsData from "@/data/certificationsData";
 import CertificateCard from "@/components/Certifications/CertificateCard";
 
+const sortedCertifications = [...certificationsData].sort((a, b) =>
+  a.issuer.localeCompare(b.issuer, undefined, { sensitivity: "base" })
+);
+
 const CertificationsPage = () => {
   return (
     <>
@@ -26,7 +30,7 @@ const CertificationsPage = () => {
 
         {/* Certifications Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {certificationsData.map((cert, index) => (
+          {sortedCertifications.map((cert, index) => (
             <CertificateCard
               key={cert.title}
               item={cert}
