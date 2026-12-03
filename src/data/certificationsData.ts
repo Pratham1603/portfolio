@@ -145,6 +145,18 @@ const certificationsData: Certification[] = [
     description: "Designing cyclical agent workflows, memory systems, human-in-the-loop validation, and distributed multi-agent architectures.",
   },
   {
+    title: "Fundamentals of Agents",
+    issuer: "Hugging Face Agents Course",
+    issueDate: "December 3, 2026",
+    credentialUrl: "/images/certifications/huggingface-fundamentals-of-agents.png",
+    credentialId: "HF-AGENTS-UNIT1",
+    image: "/images/certifications/huggingface-fundamentals-of-agents.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["AI Agents", "Hugging Face", "smolagents"],
+    description: "Awarded Certificate of Achievement for completing Unit 1: Foundations of Agents in the Hugging Face Agents Course.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
