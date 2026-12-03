@@ -73,6 +73,18 @@ const certificationsData: Certification[] = [
     description: "Verified Claude Academy completion badge for Introduction to evals covering evaluation design, grading rubrics, and systematic LLM testing.",
   },
   {
+    title: "Tool use with the Messages API",
+    issuer: "Claude Academy",
+    issueDate: "December 3, 2026",
+    credentialUrl: "https://academy.claude.com/verify/0879ba12cd4188e887d7de0dee2de459",
+    credentialId: "0879ba12cd4188e887d7de0dee2de459",
+    image: "/images/certifications/claude-tool-use.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Tool Use", "Messages API", "Claude"],
+    description: "Verified Claude Academy completion badge for Tool use with the Messages API covering structured tool schemas, tool-calling loops, and multi-step agent execution.",
+  },
+  {
     title: "Deep Learning Specialization",
     issuer: "DeepLearning.AI",
     issueDate: "2024",
