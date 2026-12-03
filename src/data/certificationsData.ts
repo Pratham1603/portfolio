@@ -145,6 +145,18 @@ const certificationsData: Certification[] = [
     description: "Designing cyclical agent workflows, memory systems, human-in-the-loop validation, and distributed multi-agent architectures.",
   },
   {
+    title: "Design and Build Agentic Systems",
+    issuer: "OpenAI Academy",
+    issueDate: "December 3, 2026",
+    credentialUrl: "https://oaiacademy.credential.net/006652ee-845c-406a-9c58-6b15a6655b1f",
+    credentialId: "006652ee-845c-406a-9c58-6b15a6655b1f",
+    image: "/images/certifications/openai-agentic-systems.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Agentic Systems", "Multi-Agent Routing", "OpenAI API"],
+    description: "Verified OpenAI Academy credential for Design and Build Agentic Systems covering agent role design, tool-access boundaries, multi-agent routing, handoff design, and safety testing.",
+  },
+  {
     title: "Fundamentals of Agents",
     issuer: "Hugging Face Agents Course",
     issueDate: "December 3, 2026",
