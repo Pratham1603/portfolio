@@ -181,6 +181,18 @@ const certificationsData: Certification[] = [
     description: "Verified LangChain Academy certificate for Introduction to LangChain - Python covering runnable chains, structured outputs, tool calling, and agent fundamentals.",
   },
   {
+    title: "Introduction to LangGraph - Python",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/qg5wtyb9lr",
+    credentialId: "qg5wtyb9lr",
+    image: "/images/certifications/langgraph-intro-python.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["LangGraph", "Python", "AI Agents"],
+    description: "Verified LangChain Academy certificate for Introduction to LangGraph - Python covering stateful agent graphs, memory, streaming, and human-in-the-loop workflows.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
