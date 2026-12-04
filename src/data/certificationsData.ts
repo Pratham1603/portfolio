@@ -241,6 +241,18 @@ const certificationsData: Certification[] = [
     description: "Verified LangChain Academy certificate for Monitoring Production Agents covering tracing, latency & cost telemetry, alerting, and production agent observability.",
   },
   {
+    title: "Introduction to Agent Observability & Evaluations",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/scxrenhq4r",
+    credentialId: "scxrenhq4r",
+    image: "/images/certifications/langchain-agent-observability-evaluations.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Observability", "Evaluations", "LangSmith"],
+    description: "Verified LangChain Academy certificate for Introduction to Agent Observability & Evaluations covering LangSmith tracing, evaluation datasets, and agent performance measurement.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
