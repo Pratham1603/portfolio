@@ -169,6 +169,18 @@ const certificationsData: Certification[] = [
     description: "Verified OpenAI Academy credential for Build with Retrieval-Augmented Generation covering retrieval pipeline design, context quality assessment, failure diagnosis, and retrieval evaluation.",
   },
   {
+    title: "Evaluate AI Applications",
+    issuer: "OpenAI Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://oaiacademy.credential.net/4d112be8-06fc-45c4-aac6-8529cb961814",
+    credentialId: "4d112be8-06fc-45c4-aac6-8529cb961814",
+    image: "/images/certifications/openai-evaluate-ai-apps.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Evaluations", "Promptfoo", "OpenAI API"],
+    description: "Verified OpenAI Academy credential for Evaluate AI Applications covering evaluation dataset design, deterministic and model-based grading, rubric design, and regression testing.",
+  },
+  {
     title: "Fundamentals of Agents",
     issuer: "Hugging Face Agents Course",
     issueDate: "December 3, 2026",
