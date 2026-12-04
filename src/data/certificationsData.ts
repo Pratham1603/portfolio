@@ -301,18 +301,6 @@ const certificationsData: Certification[] = [
     description: "Completed the Qdrant Beginner Certification (92% score) covering vector databases, similarity search, collections, and payload filtering.",
   },
   {
-    title: "Vector Search & Production RAG Pipelines",
-    issuer: "Qdrant Academy",
-    issueDate: "2025",
-    credentialUrl: "https://academy.qdrant.tech",
-    credentialId: "QDRANT-RAG-9912",
-    image: "/images/certifications/vector-search-qdrant.svg",
-    status: "Verified",
-    category: "RAG",
-    skills: ["Qdrant", "Vector DB", "Production RAG"],
-    description: "Architecting high-throughput semantic search engines, dense vector indexing, payload filtering, and sub-second latency retrieval pipelines.",
-  },
-  {
     title: "AWS Certified Machine Learning – Specialty",
     issuer: "Amazon Web Services",
     issueDate: "2024",
