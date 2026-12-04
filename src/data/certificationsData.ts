@@ -169,6 +169,18 @@ const certificationsData: Certification[] = [
     description: "Awarded Certificate of Achievement for completing Unit 1: Foundations of Agents in the Hugging Face Agents Course.",
   },
   {
+    title: "Introduction to LangChain - Python",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/uoo7e7a3yc",
+    credentialId: "uoo7e7a3yc",
+    image: "/images/certifications/langchain-intro-python.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["LangChain", "Python", "AI Agents"],
+    description: "Verified LangChain Academy certificate for Introduction to LangChain - Python covering runnable chains, structured outputs, tool calling, and agent fundamentals.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
