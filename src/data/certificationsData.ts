@@ -157,6 +157,18 @@ const certificationsData: Certification[] = [
     description: "Verified OpenAI Academy credential for Design and Build Agentic Systems covering agent role design, tool-access boundaries, multi-agent routing, handoff design, and safety testing.",
   },
   {
+    title: "Build with Retrieval-Augmented Generation",
+    issuer: "OpenAI Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://oaiacademy.credential.net/11b1266b-8cfb-4a76-8bf7-a06f01ab4bed#acc.AVnefW3J",
+    credentialId: "11b1266b-8cfb-4a76-8bf7-a06f01ab4bed",
+    image: "/images/certifications/openai-rag.png",
+    status: "Verified",
+    category: "RAG",
+    skills: ["RAG", "Retrieval Evaluation", "OpenAI API"],
+    description: "Verified OpenAI Academy credential for Build with Retrieval-Augmented Generation covering retrieval pipeline design, context quality assessment, failure diagnosis, and retrieval evaluation.",
+  },
+  {
     title: "Fundamentals of Agents",
     issuer: "Hugging Face Agents Course",
     issueDate: "December 3, 2026",
