@@ -193,6 +193,18 @@ const certificationsData: Certification[] = [
     description: "Verified LangChain Academy certificate for Introduction to LangGraph - Python covering stateful agent graphs, memory, streaming, and human-in-the-loop workflows.",
   },
   {
+    title: "Introduction to Deep Agents",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/rpylkbxmec",
+    credentialId: "rpylkbxmec",
+    image: "/images/certifications/langchain-deep-agents.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Deep Agents", "LangGraph", "AI Agents"],
+    description: "Verified LangChain Academy certificate for Introduction to Deep Agents covering planning, sub-agent delegation, long-horizon execution, and persistent context management.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
