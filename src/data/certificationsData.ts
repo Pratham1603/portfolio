@@ -181,6 +181,18 @@ const certificationsData: Certification[] = [
     description: "Verified OpenAI Academy credential for Evaluate AI Applications covering evaluation dataset design, deterministic and model-based grading, rubric design, and regression testing.",
   },
   {
+    title: "Optimize AI Application Performance",
+    issuer: "OpenAI Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://oaiacademy.credential.net/ab2334e0-be14-4b69-9bdb-3a59651420c9",
+    credentialId: "ab2334e0-be14-4b69-9bdb-3a59651420c9",
+    image: "/images/certifications/openai-optimize-ai-apps.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Production Monitoring", "Latency & Cost Optimization", "OpenAI API"],
+    description: "Verified OpenAI Academy credential for Optimize AI Application Performance covering production monitoring, regression detection, release decisions, and latency/throughput/cost trade-offs.",
+  },
+  {
     title: "Fundamentals of Agents",
     issuer: "Hugging Face Agents Course",
     issueDate: "December 3, 2026",
