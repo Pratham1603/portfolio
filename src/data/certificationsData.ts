@@ -229,6 +229,18 @@ const certificationsData: Certification[] = [
     description: "Verified LangChain Academy certificate for Introduction to LangSmith Agent Server covering agent deployment, streaming APIs, thread persistence, and production orchestration.",
   },
   {
+    title: "Monitoring Production Agents",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/7j1ugzx70y",
+    credentialId: "7j1ugzx70y",
+    image: "/images/certifications/langchain-monitoring-production-agents.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["Observability", "LangSmith", "AI Agents"],
+    description: "Verified LangChain Academy certificate for Monitoring Production Agents covering tracing, latency & cost telemetry, alerting, and production agent observability.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
