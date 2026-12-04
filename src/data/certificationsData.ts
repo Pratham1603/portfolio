@@ -217,6 +217,18 @@ const certificationsData: Certification[] = [
     description: "Verified LangChain Academy certificate for Improving Agents With Evals covering dataset curation, trajectory evaluators, LLM-as-judge rubrics, and iterative agent optimization.",
   },
   {
+    title: "Introduction to LangSmith Agent Server",
+    issuer: "LangChain Academy",
+    issueDate: "December 4, 2026",
+    credentialUrl: "https://academy.langchain.com/certificates/llnwrvulr2",
+    credentialId: "llnwrvulr2",
+    image: "/images/certifications/langchain-langsmith-agent-server.png",
+    status: "Verified",
+    category: "AI Agents",
+    skills: ["LangSmith", "Agent Server", "AI Agents"],
+    description: "Verified LangChain Academy certificate for Introduction to LangSmith Agent Server covering agent deployment, streaming APIs, thread persistence, and production orchestration.",
+  },
+  {
     title: "Qdrant Beginner Certification",
     issuer: "Qdrant",
     issueDate: "December 2026",
