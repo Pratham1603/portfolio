@@ -64,10 +64,22 @@ export default function GlobalCommandPalette() {
   const [isMac, setIsMac] = useState(false);
   const [copiedAction, setCopiedAction] = useState<"email" | "url" | null>(null);
   const [placement, setPlacement] = useState<PalettePlacement>("center");
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
     setMounted(true);
     setIsMac(/Mac|iPhone|iPod|iPad/i.test(navigator.platform || navigator.userAgent));
+
+    const handleResize = () => {
+      const mobile = window.innerWidth < 680;
+      setIsMobile(mobile);
+      if (mobile) {
+        setOpen(false);
+      }
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
 
     try {
       const savedPlacement = window.localStorage.getItem(PLACEMENT_STORAGE_KEY);
@@ -77,10 +89,13 @@ export default function GlobalCommandPalette() {
     } catch {
       // Ignore storage access errors in private browsing contexts
     }
+
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (window.innerWidth < 680) return;
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
         setOpen((prev) => !prev);
@@ -179,12 +194,16 @@ export default function GlobalCommandPalette() {
     "dark:shadow-[0_24px_70px_-15px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.14)]"
   );
 
+  if (isMobile) {
+    return null;
+  }
+
   return (
     <>
-      {/* Persistent bottom-right rectangular frosted-glass dock */}
+      {/* Persistent bottom-right rectangular frosted-glass dock (desktop only) */}
       <div
         className={cn(
-          "fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex items-center rounded-xl overflow-hidden",
+          "hidden min-[680px]:flex fixed bottom-5 right-5 z-40 items-center rounded-xl overflow-hidden",
           "backdrop-blur-xl backdrop-saturate-150 transition-all duration-200 hover:-translate-y-0.5",
           "bg-white/75 hover:bg-white/90 text-neutral-800 border border-black/[0.1]",
           "shadow-[0_8px_30px_rgba(15,23,42,0.12),inset_0_1px_0_0_rgba(255,255,255,0.9)]",
