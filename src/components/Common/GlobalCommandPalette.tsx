@@ -22,7 +22,6 @@ import {
   Moon,
   PanelBottom,
   Search,
-  Sparkles,
   Sun,
   User,
 } from "lucide-react";
@@ -38,28 +37,9 @@ import {
   CommandShortcut,
 } from "@/components/ui/command";
 import { siteConfig } from "@/config/site.config";
-import certificationsData from "@/data/certificationsData";
-import servicesData from "@/data/servicesData";
-import searchIndex from "@/data/searchIndex.json";
 import { cn } from "@/lib/utils";
 
 type PalettePlacement = "center" | "bottom-right";
-
-type SearchIndexItem = {
-  slug: string;
-  path: string;
-  title: string;
-  description: string;
-  category: string;
-  tags: string[];
-  featured: boolean;
-  date: string;
-};
-
-const typedSearchIndex = searchIndex as {
-  projects: SearchIndexItem[];
-  blogs: SearchIndexItem[];
-};
 
 const PLACEMENT_STORAGE_KEY = "portfolio-command-palette-placement";
 
@@ -255,7 +235,7 @@ export default function GlobalCommandPalette() {
           <DialogPrimitive.Content
             aria-describedby={undefined}
             className={cn(
-              "fixed z-50 w-[calc(100vw-1.5rem)] max-w-[580px] rounded-2xl overflow-hidden outline-none",
+              "fixed z-50 w-[calc(100vw-1.5rem)] max-w-[540px] rounded-2xl overflow-hidden outline-none",
               "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 duration-200",
               placement === "center"
                 ? "inset-0 m-auto h-fit"
@@ -274,15 +254,34 @@ export default function GlobalCommandPalette() {
               <CommandInput
                 value={search}
                 onValueChange={setSearch}
-                placeholder="Type a command or search pages, projects, certs..."
+                placeholder="Navigate pages or switch theme..."
               />
 
               <CommandList className="max-h-[360px] p-1">
                 <CommandEmpty className="py-8 text-center text-sm text-neutral-500 dark:text-neutral-400">
-                  No matching pages, projects, or commands found.
+                  No matching navigation pages or commands found.
                 </CommandEmpty>
 
-                <CommandGroup heading="Appearance & Quick Actions">
+                <CommandGroup heading="Navigation">
+                  {navItems.map((item) => (
+                    <CommandItem
+                      key={item.path}
+                      value={`Page ${item.name} ${item.description}`}
+                      onSelect={() => navigateTo(item.path)}
+                      className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                    >
+                      {NAV_ICONS[item.path] || <CommandIcon className="h-4 w-4 opacity-80" />}
+                      <span>{item.name}</span>
+                      <CommandShortcut className="hidden sm:inline">
+                        {item.path}
+                      </CommandShortcut>
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+
+                <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
+
+                <CommandGroup heading="Appearance & Actions">
                   <CommandItem
                     value="Switch to Light Mode Theme"
                     onSelect={() => setTheme("light")}
@@ -393,121 +392,6 @@ export default function GlobalCommandPalette() {
                     </CommandItem>
                   )}
                 </CommandGroup>
-
-                <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
-
-                <CommandGroup heading="Navigation">
-                  {navItems.map((item) => (
-                    <CommandItem
-                      key={item.path}
-                      value={`Page ${item.name} ${item.description}`}
-                      onSelect={() => navigateTo(item.path)}
-                      className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
-                    >
-                      {NAV_ICONS[item.path] || <CommandIcon className="h-4 w-4 opacity-80" />}
-                      <span>{item.name}</span>
-                      <CommandShortcut className="hidden sm:inline">
-                        {item.path}
-                      </CommandShortcut>
-                    </CommandItem>
-                  ))}
-                </CommandGroup>
-
-                {typedSearchIndex.projects.length > 0 && (
-                  <>
-                    <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
-                    <CommandGroup heading="Projects">
-                      {typedSearchIndex.projects.map((project) => (
-                        <CommandItem
-                          key={project.slug}
-                          value={`Project ${project.title} ${project.category} ${project.tags.join(" ")} ${project.description}`}
-                          onSelect={() => navigateTo(project.path)}
-                          className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
-                        >
-                          <FolderKanban className="h-4 w-4 opacity-80" />
-                          <span className="truncate">{project.title}</span>
-                          {project.category && (
-                            <CommandShortcut className="hidden sm:inline truncate max-w-[160px]">
-                              {project.category}
-                            </CommandShortcut>
-                          )}
-                        </CommandItem>
-                      ))}
-                    </CommandGroup>
-                  </>
-                )}
-
-                {typedSearchIndex.blogs.length > 0 && (
-                  <>
-                    <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
-                    <CommandGroup heading="Blogs">
-                      {typedSearchIndex.blogs.map((blog) => (
-                        <CommandItem
-                          key={blog.slug}
-                          value={`Blog ${blog.title} ${blog.category} ${blog.tags.join(" ")} ${blog.description}`}
-                          onSelect={() => navigateTo(blog.path)}
-                          className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
-                        >
-                          <BookOpen className="h-4 w-4 opacity-80" />
-                          <span className="truncate">{blog.title}</span>
-                          {blog.category && (
-                            <CommandShortcut className="hidden sm:inline truncate max-w-[160px]">
-                              {blog.category}
-                            </CommandShortcut>
-                          )}
-                        </CommandItem>
-                      ))}
-                    </CommandGroup>
-                  </>
-                )}
-
-                {servicesData.length > 0 && (
-                  <>
-                    <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
-                    <CommandGroup heading="Services">
-                      {servicesData.map((service) => (
-                        <CommandItem
-                          key={service.id}
-                          value={`Service ${service.title} ${service.tag} ${service.description}`}
-                          onSelect={() => navigateTo("/services")}
-                          className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
-                        >
-                          <Sparkles className="h-4 w-4 opacity-80" />
-                          <span className="truncate">{service.title}</span>
-                          <CommandShortcut className="hidden sm:inline">
-                            {service.tag}
-                          </CommandShortcut>
-                        </CommandItem>
-                      ))}
-                    </CommandGroup>
-                  </>
-                )}
-
-                {certificationsData.length > 0 && (
-                  <>
-                    <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
-                    <CommandGroup heading="Certifications">
-                      {certificationsData.map((cert, index) => (
-                        <CommandItem
-                          key={`${cert.title}-${index}`}
-                          value={`Certificate ${cert.title} ${cert.issuer} ${cert.category || ""} ${(cert.skills || []).join(" ")}`}
-                          onSelect={() =>
-                            cert.credentialUrl
-                              ? openExternal(cert.credentialUrl)
-                              : navigateTo("/certifications")
-                          }
-                          className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
-                        >
-                          <Award className="h-4 w-4 opacity-80" />
-                          <span className="truncate">{cert.title}</span>
-                          <CommandShortcut className="hidden sm:inline">
-                            {cert.issuer}
-                          </CommandShortcut>
-                        </CommandItem>
-                      ))}
-                    </CommandGroup>
-                  </>
-                )}
 
                 {socialItems.length > 0 && (
                   <>
