@@ -15,7 +15,7 @@ const Footer = (
     <footer className={`flex self-end min-w-full p-3 sm:p-5 flex-col border-t-[0.5px] 
     text-gray-700 dark:text-neutral-400 border-neutral-300 dark:border-neutral-800
     space-x-3 gap-2 text-xs sm:text-sm max-w-xl md:max-w-4xl mx-auto
-    ${isMobile ? "mb-20" : ""}
+    ${isMobile ? "mb-20" : "mb-14"}
     `}>
       <div className="flex justify-between items-center">
         <div className="flex items-center">

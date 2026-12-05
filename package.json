@@ -6,11 +6,13 @@
   "license": "MIT",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/generate-search-index.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "postbuild": "next-sitemap --config next-sitemap.config.mjs && node scripts/generate-rss.mjs",
     "generate-rss": "node scripts/generate-rss.mjs",
+    "generate-search-index": "node scripts/generate-search-index.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
