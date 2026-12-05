@@ -199,10 +199,7 @@ export default function GlobalCommandPalette() {
           className="flex items-center gap-2.5 px-3.5 py-2 text-xs sm:text-sm font-medium focus:outline-none cursor-pointer"
         >
           <Search className="h-3.5 w-3.5 text-neutral-600 dark:text-neutral-300 shrink-0" />
-          <span className="hidden sm:inline text-neutral-700 dark:text-neutral-200">
-            Command Palette
-          </span>
-          <span className="sm:hidden text-neutral-700 dark:text-neutral-200">Search</span>
+          <span className="text-neutral-700 dark:text-neutral-200">Search</span>
           <kbd className="inline-flex items-center gap-0.5 rounded-md border border-black/10 dark:border-white/15 bg-black/[0.04] dark:bg-white/[0.08] px-1.5 py-0.5 font-mono text-[10px] font-medium text-neutral-600 dark:text-neutral-300">
             {shortcutHint}
           </kbd>
