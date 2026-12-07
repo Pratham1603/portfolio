@@ -2,6 +2,7 @@ import React from "react";
 import XConnectCard from "@/components/Common/XConnectCard.tsx";
 import FeaturedTile from "@/components/Common/FeaturedTile.tsx";
 import GithubContributions from "@/components/Common/GithubContributions.tsx";
+import HoverImagePreview from "@/components/Common/HoverImagePreview";
 import { PointerHighlight } from "./ui/pointer-highlight";
 import { Blog } from "@/types/blog.ts";
 import { Project } from "@/types/project.ts";
@@ -60,9 +61,9 @@ const HomePage = ({ featuredContent }: HomePageProps) => {
         <div className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed space-y-4">
           <p>
             Hey, I’m Pratham, in{" "}
-            <u className="underline underline-offset-[3px] decoration-neutral-400 dark:decoration-neutral-600 font-medium text-neutral-900 dark:text-white">
+            <HoverImagePreview imageSrc="/images/hover/mumbai.jpg" alt="Mumbai skyline and Gateway of India">
               Mumbai
-            </u>
+            </HoverImagePreview>
             , and I build AI systems that hold up on real work. I’m a B.Tech student in CSE (
             <u className="underline underline-offset-[3px] decoration-neutral-400 dark:decoration-neutral-600 font-medium text-neutral-900 dark:text-white">
               AI & ML
@@ -76,9 +77,9 @@ const HomePage = ({ featuredContent }: HomePageProps) => {
 
           <p>
             A demo agent is easy and a production one is not, so I care about evals and traces as much as the model. At{" "}
-            <u className="underline underline-offset-[3px] decoration-neutral-400 dark:decoration-neutral-600 font-medium text-neutral-900 dark:text-white">
+            <HoverImagePreview imageSrc="/images/hover/jio.jpg" alt="Jio Platforms campus">
               Jio
-            </u>{" "}
+            </HoverImagePreview>{" "}
             I built production RAG pipelines on Qdrant, GPT-4, and text-embedding-3 that handled 25,000 queries a day in under 0.8 seconds, lifting customer satisfaction from 3.2 to 4.6 out of 5.
           </p>
 
