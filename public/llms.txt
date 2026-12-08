@@ -1,12 +1,56 @@
-# Pratham Harer, Portfolio
+# Pratham Harer
 
-> AI Engineer building intelligent backends, ML systems, and scalable APIs.
+> AI Agent Engineer specializing in Agentic AI, LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and scalable AI backends. Based in Mumbai, India.
 
-## Pages
-- / : Home
-- /about : About
-- /projects : Projects
-- /certifications : Certifications
-- /blogs : Blog
-- /services : Services
-- /contact : Contact
+## Identity & Quick Links
+- **Name:** Pratham Harer
+- **Primary Role:** AI Agent Engineer
+- **Portfolio:** https://pratham-harer.is-an.ai/
+- **GitHub:** https://github.com/Pratham1603
+- **LinkedIn:** https://www.linkedin.com/in/pratham-harer-143112315/
+- **Medium:** https://medium.com/@prathamharer1603
+- **X / Twitter:** https://x.com/HarerPrath74363
+- **Resume:** https://pratham-harer.is-an.ai/resume.pdf
+- **Contact:** prathamharer1603@gmail.com (https://pratham-harer.is-an.ai/contact)
+- **Full Profile (AI / Recruiter Markdown):** https://pratham-harer.is-an.ai/llms-full.txt
+- **Structured JSON Profile:** https://pratham-harer.is-an.ai/candidate-profile.json
+
+## Core Technical Skills
+- **Agentic AI & LLMs:** Agentic AI, Multi-Agent Systems, LangGraph, LangChain, Model Context Protocol (MCP), Claude API, OpenAI API, Tool Calling, Prompt Engineering
+- **RAG & Retrieval:** Retrieval-Augmented Generation (RAG), Qdrant, Vector Databases, OpenAI text-embedding-3, Semantic Search, Hybrid Retrieval
+- **Evaluations & LLMOps:** AI Evaluations (Evals), LangSmith, Promptfoo, LLM Observability & Tracing, Guardrails & AI Security, Latency & Cost Optimization
+- **Backend & Infrastructure:** Python, FastAPI, Docker, PostgreSQL, Prisma ORM, MySQL, Microservices, REST APIs
+- **ML & Computer Vision:** Deep Learning, PyTorch, Vision Transformers (ViT), Semantic Scene Segmentation, Amazon SageMaker
+
+## Experience
+- **UAI Hawkathon 2026** — Semantic Scene Segmentation (May 2026): Built a Vision Transformer-based solution using synthetic data to interpret complex off-road environments. Achieved 79.4% pixel accuracy and 0.412 IoU with real-time segmentation visualization. Collaborated on an end-to-end AI pipeline covering model training, evaluation, and deployment.
+- **Generative AI Engineer** — Jio Platforms Limited (JPL) (Dec 2025 - Mar 2026): Engineered production RAG pipelines using Qdrant, GPT-4, and text-embedding-3. Processed 25,000 daily queries with under 0.8-second latency. Improved customer satisfaction from 3.2 to 4.6/5.0, delivering $600K–$800K annual impact.
+
+## Education
+- **B.E. / B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)** — Lokmanya Tilak College of Engineering (2023 – 2027) | CGPA: 9.68 | Ranked 1st in 1st Year & 2nd Year Engineering
+
+## Key Projects
+- [AI Market Intelligence Agent](https://pratham-harer.is-an.ai/projects/market-intelligence-agent): Autonomous multi-agent market intelligence platform that plans research tasks, crawls live web docs via Context.dev, evaluates impact with Laya AI, and streams cited executive dossiers in real time. | Live: https://market-intelligence-agent-vert.vercel.app | GitHub: https://github.com/Pratham1603/market-intelligence-agent/
+- [Haulage Backend 2026](https://pratham-harer.is-an.ai/projects/haulage-backend): A production-grade haulage and logistics backend with autonomous AI routing, real-time vehicle tracking, microservices, and Prisma PostgreSQL. | GitHub: https://github.com/Pratham1603/haulage-backend-2026
+- [Sezzle AI Customer Support Agent](https://pratham-harer.is-an.ai/projects/sezzle-ai): RAG-powered conversational AI agent for Sezzle BNPL with intent classification, agentic order actions, confidence scoring, and real-time analytics. | Live: https://sezzle-ai-customer-support-agent.vercel.app/ | GitHub: https://github.com/Pratham1603/sezzle-ai-customer-support-agent
+- [fetchbean](https://pratham-harer.is-an.ai/projects/fetchbean): One API key for 1,000+ tools across ~100 providers: managed web tools, live data, and connected accounts like GitHub, Slack... | Live: https://fetchbean.com
+- [Indian Startup Funding Tracker](https://pratham-harer.is-an.ai/projects/indian-startup-funding-tracker): Interactive data analytics dashboard tracking Indian startup funding activity, investor rounds, and sector breakdowns updated weekly. | GitHub: https://github.com/Pratham1603/indian-startup-funding-tracker
+- [Kay AI](https://pratham-harer.is-an.ai/projects/kay-ai): AI co-workers that automate client intake, carrier form submissions, and policy comparison for insurance brokerages... | Live: https://kay.ai
+- [FinSight.AI](https://pratham-harer.is-an.ai/projects/finsight-ai): Real-time AI financial intelligence system with multi-agent SEC filings analysis, sentiment evaluation, and interactive market analytics. | GitHub: https://github.com/Pratham1603
+- [KrishiMarg](https://pratham-harer.is-an.ai/projects/krishimarg): AI-driven agricultural decision support platform leveraging computer vision and deep learning models for early crop disease detection. | GitHub: https://github.com/Pratham1603
+- [LTCE Academic Portal](https://pratham-harer.is-an.ai/projects/ltce-portal): Comprehensive departmental management portal managing student records, attendance analytics, and faculty scheduling. | GitHub: https://github.com/Pratham1603
+
+## Achievements & Certifications
+- 9.68 CGPA and 1st Rank twice in Engineering (Lokmanya Tilak College of Engineering)
+- 3rd Place at UAI Hawkathon 2026 (Off-road semantic scene segmentation using Vision Transformers)
+- 30 verified certifications across Claude Academy, OpenAI Academy, LangChain Academy, Qdrant, DeepLearning.AI, AWS, Hugging Face, and Lokmanya Tilak College of Engineering ([Full list](https://pratham-harer.is-an.ai/certifications))
+
+## Portfolio Navigation
+- [Home](https://pratham-harer.is-an.ai/)
+- [About](https://pratham-harer.is-an.ai/about)
+- [Experience](https://pratham-harer.is-an.ai/experience)
+- [Projects](https://pratham-harer.is-an.ai/projects)
+- [Certifications](https://pratham-harer.is-an.ai/certifications)
+- [Blogs](https://pratham-harer.is-an.ai/blogs)
+- [Services](https://pratham-harer.is-an.ai/services)
+- [Contact](https://pratham-harer.is-an.ai/contact)

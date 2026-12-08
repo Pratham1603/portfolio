@@ -10,6 +10,7 @@ interface SEOProps {
   image?: string;
   canonicalPath?: string;
   type?: "website" | "article";
+  schemaType?: "WebPage" | "ProfilePage" | "CollectionPage";
   noindex?: boolean;
   nofollow?: boolean;
 }
@@ -58,6 +59,7 @@ const SEO: React.FC<SEOProps> = (props: SEOProps) => {
     image,
     canonicalPath,
     type = "website",
+    schemaType = "WebPage",
     noindex = false,
     nofollow = false,
   } = props;
@@ -74,7 +76,7 @@ const SEO: React.FC<SEOProps> = (props: SEOProps) => {
   const robotsContent = `${noindex ? "noindex" : "index"}, ${nofollow ? "nofollow" : "follow"}`;
   const webpageJsonLd = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": schemaType,
     "@id": `${canonicalUrl}#webpage`,
     name: resolvedTitle,
     description,
@@ -84,6 +86,14 @@ const SEO: React.FC<SEOProps> = (props: SEOProps) => {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
     },
+    ...(schemaType === "ProfilePage"
+      ? {
+          mainEntity: {
+            "@type": "Person",
+            "@id": `${SITE_URL}/#person`,
+          },
+        }
+      : {}),
     about: {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,

@@ -11,6 +11,7 @@ type Project = {
   techStack?: string[];
   image: string;
   link?: string;
+  github?: string;
   label?: string;
   status: ProjectStatus;
   slug: string;

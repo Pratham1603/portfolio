@@ -9,8 +9,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "postbuild": "next-sitemap --config next-sitemap.config.mjs && node scripts/generate-rss.mjs",
+    "postbuild": "next-sitemap --config next-sitemap.config.mjs && node scripts/generate-rss.mjs && node scripts/generate-discoverability.mjs",
     "generate-rss": "node scripts/generate-rss.mjs",
+    "generate-discoverability": "node scripts/generate-discoverability.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {

@@ -8,9 +8,10 @@ const About = () => {
     <>
       <SEO
         title={"About"}
-        description={`About ${siteConfig.name}: ${siteConfig.role}.`}
-        keywords={`About ${siteConfig.name}, ${siteConfig.role}, bio`}
+        description={`About ${siteConfig.name}: ${siteConfig.bio}`}
+        keywords={`About ${siteConfig.name}, AI Agent Engineer, Agentic AI, LLMs, RAG, MCP, FastAPI`}
         canonicalPath="/about"
+        schemaType="ProfilePage"
       />
       <AboutPage/>
     </>

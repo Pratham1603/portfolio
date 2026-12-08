@@ -109,8 +109,13 @@ export default function App({ Component, pageProps }: AppPropsWithLayout) {
         <meta key="twitter:title" name="twitter:title" content={metadata.title} />
         <meta key="twitter:description" name="twitter:description" content={metadata.description} />
         <meta key="twitter:image" name="twitter:image" content={DEFAULT_IMAGE} />
+        <script
+          key="global-jsonld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </Head>
-      <Script id={"json-ld"} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
       <GoogleAnalytics />
       <Script
         id="microsoft-clarity"

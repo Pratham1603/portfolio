@@ -21,6 +21,11 @@ const ProjectPage = ({posts, post}: ProjectPageProps) => {
     return <div className="text-white">Loading...</div>;
   }
 
+  const repoUrl =
+    post?.github ||
+    (post?.link?.includes('github.com') ? post.link : undefined) ||
+    (post?.secondaryLink?.includes('github.com') ? post.secondaryLink : undefined);
+
   return (
     <>
       {post && (
@@ -32,8 +37,9 @@ const ProjectPage = ({posts, post}: ProjectPageProps) => {
             dangerouslySetInnerHTML={{
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
-                '@type': 'CreativeWork',
+                '@type': repoUrl ? ['CreativeWork', 'SoftwareSourceCode'] : 'CreativeWork',
                 '@id': `${siteConfig.siteUrl}/projects/${post.slug}#project`,
+                name: post.title,
                 headline: post.title,
                 description: post.description,
                 datePublished: post.date,
@@ -43,6 +49,7 @@ const ProjectPage = ({posts, post}: ProjectPageProps) => {
                 inLanguage: 'en-US',
                 author: {
                   '@type': 'Person',
+                  '@id': `${siteConfig.siteUrl}/#person`,
                   name: siteConfig.name,
                   url: siteConfig.siteUrl,
                 },
@@ -62,6 +69,7 @@ const ProjectPage = ({posts, post}: ProjectPageProps) => {
                 },
                 keywords: post.tags?.join(', '),
                 programmingLanguage: post.techStack?.join(', '),
+                ...(repoUrl ? { codeRepository: repoUrl } : {}),
                 about: post.label,
                 sameAs: post.link,
               }),
@@ -73,6 +81,7 @@ const ProjectPage = ({posts, post}: ProjectPageProps) => {
         title={post ? `${post.title} | Project` : "Projects"}
         description={post?.description || `Projects by ${siteConfig.name}.`}
         keywords={post?.tags?.join(',')}
+        image={post?.image}
         canonicalPath={post ? `/projects/${post.slug}` : "/projects"}
         type={post ? "article" : "website"}
       />

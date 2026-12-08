@@ -1,6 +1,65 @@
+# Googlebot
+User-agent: Googlebot
+Allow: /
+Disallow: /404
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
+Disallow: /404
+
+# OAI-SearchBot
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /404
+
+# ChatGPT-User
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /404
+
+# GPTBot
+User-agent: GPTBot
+Allow: /
+Disallow: /404
+
+# ClaudeBot
+User-agent: ClaudeBot
+Allow: /
+Disallow: /404
+
+# Claude-Web
+User-agent: Claude-Web
+Allow: /
+Disallow: /404
+
+# Anthropic-AI
+User-agent: Anthropic-AI
+Allow: /
+Disallow: /404
+
+# PerplexityBot
+User-agent: PerplexityBot
+Allow: /
+Disallow: /404
+
+# Applebot
+User-agent: Applebot
+Allow: /
+Disallow: /404
+
+# Bytespider
+User-agent: Bytespider
+Disallow: /
+
+# CCBot
+User-agent: CCBot
+Disallow: /
+
 # *
 User-agent: *
 Allow: /
+Disallow: /404
 
 # Host
 Host: https://pratham-harer.is-an.ai

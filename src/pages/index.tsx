@@ -36,6 +36,7 @@ export default function Home({ featuredContent }: HomeProps) {
         description={siteConfig.seo.defaultDescription}
         keywords={siteConfig.seo.keywords}
         canonicalPath="/"
+        schemaType="ProfilePage"
       />
       <BackgroundBeamsWithCollision className="min-h-full">
         <HomePage featuredContent={featuredContent} />

@@ -34,6 +34,7 @@ const BlogsList = ({ posts = [] }: BlogsListProps) => {
         description="Thoughts I have poured out of my head so I can look at them properly."
         keywords="Pratham Harer blog, Medium articles, AI engineer, MCP, Machine Learning"
         canonicalPath="/blogs"
+        schemaType="CollectionPage"
       />
       <BlogPostList posts={posts as any} />
     </>

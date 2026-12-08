@@ -77,8 +77,8 @@ const JourneyPage: React.FC = () => {
     <>
       <SEO
         title="Experience"
-        description={`Work history and background for ${siteConfig.name}.`}
-        keywords={`${siteConfig.name}, experience, career, work history`}
+        description={`Work experience and education of ${siteConfig.name}: Generative AI Engineer at Jio Platforms Limited, UAI Hawkathon 2026 (3rd Place), and B.Tech CSE (AI & ML) at Lokmanya Tilak College of Engineering.`}
+        keywords={`${siteConfig.name}, experience, Jio Platforms, UAI Hawkathon, Lokmanya Tilak College of Engineering, AI Agent Engineer`}
         canonicalPath="/experience"
       />
       <div

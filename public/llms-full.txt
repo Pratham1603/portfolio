@@ -1,0 +1,220 @@
+# Pratham Harer — Comprehensive Technical Profile
+
+> AI Agent Engineer specializing in Agentic AI, LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), evaluations, and production FastAPI backends. Based in Mumbai, India.
+
+## 1. Professional Identity
+- **Full Name:** Pratham Harer
+- **Primary Role:** AI Agent Engineer
+- **Target Roles:** AI Agent Engineer, Generative AI Engineer, AI Engineer, RAG / LLM Systems Engineer, Backend AI Engineer
+- **Specializations:** Agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), AI Engineering, AI Evaluations & Observability
+- **Location:** Mumbai, India
+- **Portfolio:** https://pratham-harer.is-an.ai/
+- **Resume (PDF):** https://pratham-harer.is-an.ai/resume.pdf
+- **Public Contact Email:** prathamharer1603@gmail.com
+- **Contact Page:** https://pratham-harer.is-an.ai/contact
+- **GitHub:** https://github.com/Pratham1603
+- **LinkedIn:** https://www.linkedin.com/in/pratham-harer-143112315/
+- **Medium:** https://medium.com/@prathamharer1603
+- **X / Twitter:** https://x.com/HarerPrath74363
+- **JSON Profile:** https://pratham-harer.is-an.ai/candidate-profile.json
+
+## 2. Technical Skills by Domain
+- **Agentic AI & LLMs:** Agentic AI, Multi-Agent Systems, LangGraph, LangChain, Model Context Protocol (MCP), Claude API, OpenAI API, Tool Calling, Prompt Engineering
+- **RAG & Vector Retrieval:** Retrieval-Augmented Generation (RAG), Qdrant, Vector Databases, OpenAI text-embedding-3, Semantic Search, Hybrid Retrieval
+- **Evaluations & LLMOps:** AI Evaluations (Evals), LangSmith, Promptfoo, LLM Observability & Tracing, Guardrails & AI Security, Latency & Cost Optimization
+- **Backend & Infrastructure:** Python, FastAPI, Docker, PostgreSQL, Prisma ORM, MySQL, Microservices, REST APIs
+- **Machine Learning & Computer Vision:** Deep Learning, PyTorch, Vision Transformers (ViT), Semantic Scene Segmentation, Amazon SageMaker
+
+## 3. Work Experience & Competition Results
+### UAI Hawkathon 2026 — Semantic Scene Segmentation (May 2026)
+Secured 3rd place at UAI Hawkathon 2026 by developing an AI-powered off-road semantic scene segmentation system.
+- Built a Vision Transformer-based solution using synthetic data to interpret complex off-road environments.
+- Achieved 79.4% pixel accuracy and 0.412 IoU with real-time segmentation visualization.
+- Collaborated on an end-to-end AI pipeline covering model training, evaluation, and deployment.
+- **Tech Stack:** Python, Computer Vision, Vision Transformers, Deep Learning, Semantic Segmentation
+- **Proof / Reference:** https://www.linkedin.com/feed/update/urn:li:activity:7453473278272094208/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE_tu0MBLx8jtKoJunk5JZit9m5-A-spB9Q
+
+### Generative AI Engineer — Jio Platforms Limited (JPL) (Dec 2025 - Mar 2026)
+Production RAG & Intelligent Systems - Building scalable retrieval-augmented generation systems with low-latency search and reliable AI responses.
+- Engineered production RAG pipelines using Qdrant, GPT-4, and text-embedding-3.
+- Processed 25,000 daily queries with under 0.8-second latency.
+- Improved customer satisfaction from 3.2 to 4.6/5.0, delivering $600K–$800K annual impact.
+- **Tech Stack:** Python, FastAPI, Qdrant, GPT-4, RAG, Embeddings
+- **Proof / Reference:** https://www.linkedin.com/in/pratham-harer-143112315/details/experience/
+
+## 4. Education
+- **Degree:** B.E. / B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)
+- **Institution:** Lokmanya Tilak College of Engineering
+- **Timeline:** 2023 – 2027
+- **Academic Standing:** 9.68 CGPA
+- Ranked 1st in First Year Engineering (FE) CSE (AI & ML)
+- Ranked 1st in Second Year Engineering (SE) CSE (AI & ML)
+
+## 5. Projects (9)
+### AI Market Intelligence Agent
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/market-intelligence-agent
+- **Category:** AI Agents | **Date:** 2026-12-01
+- **Highlight:** Multi-Agent Research | LangGraph, Gemini, Context.dev & Laya AI
+- **Description:** Autonomous multi-agent market intelligence platform that plans research tasks, crawls live web docs via Context.dev, evaluates impact with Laya AI, and streams cited executive dossiers in real time.
+- **Tags:** AI Agents, Context.dev, Laya API, Langfuse
+- **Primary URL:** https://market-intelligence-agent-vert.vercel.app
+- **GitHub Repository:** https://github.com/Pratham1603/market-intelligence-agent/
+
+### Haulage Backend 2026
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/haulage-backend
+- **Category:** Protocol and Infrastructure | **Date:** 2026-09-28
+- **Highlight:** AI Routing Engine | Autonomous Logistics Platform
+- **Description:** A production-grade haulage and logistics backend with autonomous AI routing, real-time vehicle tracking, microservices, and Prisma PostgreSQL.
+- **Tags:** Protocol and Infrastructure, Automation and Workflow, AI Agents, Context & RAG, FastAPI
+- **Primary URL:** https://github.com/Pratham1603/haulage-backend-2026
+- **GitHub Repository:** https://github.com/Pratham1603/haulage-backend-2026
+
+### Sezzle AI Customer Support Agent
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/sezzle-ai
+- **Category:** AI Agents | **Date:** 2026-09-15
+- **Highlight:** RAG-Powered AI Agent | Intent Classification & Order Actions
+- **Description:** RAG-powered conversational AI agent for Sezzle BNPL with intent classification, agentic order actions, confidence scoring, and real-time analytics.
+- **Tags:** AI Agents, Context & RAG, Security and Evaluation, Automation and Workflow
+- **Primary URL:** https://sezzle-ai-customer-support-agent.vercel.app/
+- **GitHub Repository:** https://github.com/Pratham1603/sezzle-ai-customer-support-agent
+
+### fetchbean
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/fetchbean
+- **Category:** Protocol and Infrastructure | **Date:** 2026-08-15
+- **Highlight:** One key, 1,000+ agent tools | HTTP + hosted MCP
+- **Description:** One API key for 1,000+ tools across ~100 providers: managed web tools, live data, and connected accounts like GitHub, Slack...
+- **Tags:** Protocol and Infrastructure, AI Agents, Automation and Workflow, MCP, API
+- **Primary URL:** https://fetchbean.com
+- **Docs / Secondary URL:** https://docs.fetchbean.com
+
+### Indian Startup Funding Tracker
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/indian-startup-funding-tracker
+- **Category:** Automation and Workflow | **Date:** 2026-08-01
+- **Highlight:** Weekly Funding Intelligence | Interactive Analytics & Leaderboards
+- **Description:** Interactive data analytics dashboard tracking Indian startup funding activity, investor rounds, and sector breakdowns updated weekly.
+- **Tags:** Automation and Workflow, Context & RAG, Python, Streamlit
+- **Primary URL:** https://github.com/Pratham1603/indian-startup-funding-tracker
+- **GitHub Repository:** https://github.com/Pratham1603/indian-startup-funding-tracker
+
+### Kay AI
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/kay-ai
+- **Category:** Automation and Workflow | **Date:** 2026-07-20
+- **Highlight:** Founding Engineer | AI co-workers for insurance
+- **Description:** AI co-workers that automate client intake, carrier form submissions, and policy comparison for insurance brokerages...
+- **Tags:** AI Agents, Automation and Workflow
+- **Primary URL:** https://kay.ai
+
+### FinSight.AI
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/finsight-ai
+- **Category:** Context & RAG | **Date:** 2026-06-10
+- **Highlight:** Financial AI Agents | Real-time Market Intelligence
+- **Description:** Real-time AI financial intelligence system with multi-agent SEC filings analysis, sentiment evaluation, and interactive market analytics.
+- **Tags:** Context & RAG, AI Agents, Security and Evaluation, FastAPI
+- **Primary URL:** https://github.com/Pratham1603
+- **GitHub Repository:** https://github.com/Pratham1603
+
+### KrishiMarg
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/krishimarg
+- **Category:** Automation and Workflow | **Date:** 2026-05-01
+- **Highlight:** Computer Vision | Crop Disease Detection Platform
+- **Description:** AI-driven agricultural decision support platform leveraging computer vision and deep learning models for early crop disease detection.
+- **Tags:** Automation and Workflow, Security and Evaluation, Computer Vision, Python
+- **Primary URL:** https://github.com/Pratham1603
+- **GitHub Repository:** https://github.com/Pratham1603
+
+### LTCE Academic Portal
+- **Portfolio URL:** https://pratham-harer.is-an.ai/projects/ltce-portal
+- **Category:** Protocol and Infrastructure | **Date:** 2026-04-15
+- **Highlight:** Full-Stack Portal | Academic Resource Management
+- **Description:** Comprehensive departmental management portal managing student records, attendance analytics, and faculty scheduling.
+- **Tags:** Protocol and Infrastructure, Automation and Workflow, FastAPI, MySQL
+- **Primary URL:** https://github.com/Pratham1603
+- **GitHub Repository:** https://github.com/Pratham1603
+
+## 6. Services Offered
+### AI Consulting (Strategy and ROI)
+Find out where AI agents will save you the most time and money, before you spend on building.
+- Review of your current processes and tools
+- Top 3 to 5 agent opportunities, ranked by ROI
+- Risk, cost, and timeline estimates
+- A clear roadmap you can act on
+
+### AI Agents (Autonomous Systems)
+One working AI agent that handles a real task in your business, such as support, lead qualification, or invoice processing.
+- Agent that plans, decides, and uses your tools
+- Connected to your CRM, email, database, or Slack
+- Human approval for sensitive actions
+- Fixed scope and fixed price
+
+### RAG Systems (Knowledge Retrieval)
+An assistant that answers questions from your own documents, wikis, and data, with sources shown.
+- Ingests PDFs, docs, websites, and databases
+- Accurate, grounded answers that cite sources
+- Works for staff, customers, or both
+- Permission-aware access to sensitive files
+
+### Evaluation & Security (Auditing & Guardrails)
+Already have an AI agent that fails unpredictably or worries your IT team? We find out why and fix it.
+- Test suite measuring real success rates
+- Failure analysis and prioritized fix list
+- Prompt-injection and data-leak testing
+- Guardrails and permission controls
+
+### LLMOps & Deployment (Production Scale)
+Turn a working demo into a system your team can trust and your IT department will approve.
+- Cloud deployment (AWS, Azure, or GCP)
+- Monitoring, tracing, and cost tracking
+- Access controls and audit logs
+- Documentation and team handover
+
+### Observability & Monitoring (Continuous Reliability)
+Keep your agents accurate, safe, and affordable as your business and the AI models change.
+- Monthly performance and quality reports
+- Prompt, model, and tool updates
+- Cost optimization and issue fixes
+- Small new features every month
+
+## 7. Verified Certifications & Academic Honors (30)
+- **Certificate of Excellence — Rank 1 (1st Year)** — Lokmanya Tilak College of Engineering (2023 – 2024) | ID: LTCE-FE-RANK-1 | Verify: https://pratham-harer.is-an.ai/images/certifications/ltce-rank-1-first-year.jpg
+- **Certificate of Excellence — Rank 1 (2nd Year)** — Lokmanya Tilak College of Engineering (2024 – 2025) | ID: LTCE-SE-RANK-1 | Verify: https://pratham-harer.is-an.ai/images/certifications/ltce-rank-1-second-year.jpg
+- **Introduction to Model Context Protocol** — Claude Academy (December 1, 2026) | ID: b0eb8c08188525fcff628b0ba8e4c0f0 | Verify: https://academy.claude.com/verify/b0eb8c08188525fcff628b0ba8e4c0f0
+- **Model Context Protocol: Advanced topics** — Claude Academy (December 1, 2026) | ID: c6cfad76b12d135eb093e76899fad5a6 | Verify: https://academy.claude.com/verify/c6cfad76b12d135eb093e76899fad5a6
+- **Introduction to evals** — Claude Academy (December 2, 2026) | ID: a3d070491bc96506757963acde138173 | Verify: https://academy.claude.com/verify/a3d070491bc96506757963acde138173
+- **Tool use with the Messages API** — Claude Academy (December 3, 2026) | ID: 0879ba12cd4188e887d7de0dee2de459 | Verify: https://academy.claude.com/verify/0879ba12cd4188e887d7de0dee2de459
+- **Claude Code in action** — Claude Academy (December 3, 2026) | ID: 92cac1153acddfafe2120d3d89db30dc | Verify: https://academy.claude.com/verify/92cac1153acddfafe2120d3d89db30dc
+- **Building effective human-agent teams (beta)** — Claude Academy (December 3, 2026) | ID: 8d04035cda86b0a7123d8acca0b0849e | Verify: https://academy.claude.com/verify/8d04035cda86b0a7123d8acca0b0849e
+- **AI Fluency for builders** — Claude Academy (December 4, 2026) | ID: b93dffbfc71d8fbc7ffb88cb6a0f7243 | Verify: https://academy.claude.com/verify/b93dffbfc71d8fbc7ffb88cb6a0f7243
+- **Claude 101** — Claude Academy (December 4, 2026) | ID: 4eda112cb19b26368770a036f90049a8 | Verify: https://academy.claude.com/verify/4eda112cb19b26368770a036f90049a8
+- **Claude Platform 101** — Claude Academy (December 4, 2026) | ID: 1cea6b3f546b1a315cfb2cac05d403b7 | Verify: https://academy.claude.com/verify/1cea6b3f546b1a315cfb2cac05d403b7
+- **Claude Code 101** — Claude Academy (December 5, 2026) | ID: 34d0fe1377d6f985d39d02a13dce5326 | Verify: https://academy.claude.com/verify/34d0fe1377d6f985d39d02a13dce5326
+- **Introduction to Claude Cowork** — Claude Academy (December 5, 2026) | ID: 81b49678169b8fbd2103e97542e549ea | Verify: https://academy.claude.com/verify/81b49678169b8fbd2103e97542e549ea
+- **Building with the Claude API** — Claude Academy (December 5, 2026) | ID: 473f87c2b206a217708640587fbca177 | Verify: https://academy.claude.com/verify/473f87c2b206a217708640587fbca177
+- **Deep Learning Specialization** — DeepLearning.AI (2024) | ID: DLAI-DL-83921 | Verify: https://coursera.org/verify/specialization
+- **Design and Build Agentic Systems** — OpenAI Academy (December 3, 2026) | ID: 006652ee-845c-406a-9c58-6b15a6655b1f | Verify: https://oaiacademy.credential.net/006652ee-845c-406a-9c58-6b15a6655b1f
+- **Build with Retrieval-Augmented Generation** — OpenAI Academy (December 4, 2026) | ID: 11b1266b-8cfb-4a76-8bf7-a06f01ab4bed | Verify: https://oaiacademy.credential.net/11b1266b-8cfb-4a76-8bf7-a06f01ab4bed#acc.AVnefW3J
+- **Evaluate AI Applications** — OpenAI Academy (December 4, 2026) | ID: 4d112be8-06fc-45c4-aac6-8529cb961814 | Verify: https://oaiacademy.credential.net/4d112be8-06fc-45c4-aac6-8529cb961814
+- **Optimize AI Application Performance** — OpenAI Academy (December 4, 2026) | ID: ab2334e0-be14-4b69-9bdb-3a59651420c9 | Verify: https://oaiacademy.credential.net/ab2334e0-be14-4b69-9bdb-3a59651420c9
+- **Fundamentals of Agents** — Hugging Face Agents Course (December 3, 2026) | ID: HF-AGENTS-UNIT1 | Verify: https://pratham-harer.is-an.ai/images/certifications/huggingface-fundamentals-of-agents.png
+- **Introduction to LangChain - Python** — LangChain Academy (December 4, 2026) | ID: uoo7e7a3yc | Verify: https://academy.langchain.com/certificates/uoo7e7a3yc
+- **Introduction to LangGraph - Python** — LangChain Academy (December 4, 2026) | ID: qg5wtyb9lr | Verify: https://academy.langchain.com/certificates/qg5wtyb9lr
+- **Introduction to Deep Agents** — LangChain Academy (December 4, 2026) | ID: rpylkbxmec | Verify: https://academy.langchain.com/certificates/rpylkbxmec
+- **Improving Agents With Evals** — LangChain Academy (December 4, 2026) | ID: dtpunoabc0 | Verify: https://academy.langchain.com/certificates/dtpunoabc0
+- **Introduction to LangSmith Agent Server** — LangChain Academy (December 4, 2026) | ID: llnwrvulr2 | Verify: https://academy.langchain.com/certificates/llnwrvulr2
+- **Monitoring Production Agents** — LangChain Academy (December 4, 2026) | ID: 7j1ugzx70y | Verify: https://academy.langchain.com/certificates/7j1ugzx70y
+- **Introduction to Agent Observability & Evaluations** — LangChain Academy (December 4, 2026) | ID: scxrenhq4r | Verify: https://academy.langchain.com/certificates/scxrenhq4r
+- **Qdrant Beginner Certification** — Qdrant (December 2026) | ID: QDRANT-5C57A83E | Verify: https://train.qdrant.dev/certificate/QDRANT-5C57A83E
+- **AWS Certified Machine Learning – Specialty** — Amazon Web Services (2024) | ID: AWS-MLS-72018 | Verify: https://aws.amazon.com/verification
+- **Certificate of Achievement — 3rd Position** — Universal AI University · UAi Hawkathon 2026 (May 2026) | ID: UAI-HAWK-3RD | Verify: https://pratham-harer.is-an.ai/images/certifications/uai-hawkathon-certificate.jpg
+
+## 8. Site Pages & Machine-Readable Endpoints
+- Portfolio Home: https://pratham-harer.is-an.ai/
+- About & Timeline: https://pratham-harer.is-an.ai/about
+- Experience & Education: https://pratham-harer.is-an.ai/experience
+- Projects Index: https://pratham-harer.is-an.ai/projects
+- Certifications: https://pratham-harer.is-an.ai/certifications
+- Technical Blog (Medium-synced): https://pratham-harer.is-an.ai/blogs
+- Services: https://pratham-harer.is-an.ai/services
+- Contact: https://pratham-harer.is-an.ai/contact
+- XML Sitemap: https://pratham-harer.is-an.ai/sitemap.xml
+- Robots Policy: https://pratham-harer.is-an.ai/robots.txt
+- Candidate JSON: https://pratham-harer.is-an.ai/candidate-profile.json

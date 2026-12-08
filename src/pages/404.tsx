@@ -11,6 +11,8 @@ export default function Custom404() {
         title="Page Not Found"
         description="The page you are looking for does not exist."
         canonicalPath="/404"
+        noindex={true}
+        nofollow={true}
       />
       <div className="flex flex-col items-center justify-center min-h-[50vh] text-center px-4 space-y-4">
         <span className="text-6xl font-bold tracking-tight text-neutral-900">404</span>

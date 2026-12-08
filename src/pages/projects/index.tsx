@@ -28,6 +28,7 @@ const ProjectsHome = ({allPostsData}: ProjectsHomeProps) => {
         description="Production and experimental products, from early MVPs to shipped tools."
         keywords="projects, products, portfolio, apps, tools"
         canonicalPath="/projects"
+        schemaType="CollectionPage"
       />
       <ProjectsList posts={allPostsData}/>
     </>

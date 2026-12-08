@@ -1,0 +1,853 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Machine-readable candidate profile for search engines, AI agents, and recruiter sourcing systems.",
+  "last_updated": "2026-12-08",
+  "identity": {
+    "name": "Pratham Harer",
+    "primary_role": "AI Agent Engineer",
+    "display_role": "AI Engineer",
+    "location": "Mumbai, India",
+    "summary": "AI Agent Engineer specializing in Agentic AI, LLMs, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), evaluations, and scalable Python/FastAPI backends.",
+    "portfolio_url": "https://pratham-harer.is-an.ai/",
+    "avatar_url": "https://pratham-harer.is-an.ai/images/avatar.png"
+  },
+  "target_roles": [
+    "AI Agent Engineer",
+    "Generative AI Engineer",
+    "AI Engineer",
+    "RAG / LLM Systems Engineer",
+    "Backend AI Engineer"
+  ],
+  "specializations": [
+    "Agentic AI",
+    "Large Language Models (LLMs)",
+    "Retrieval-Augmented Generation (RAG)",
+    "Model Context Protocol (MCP)",
+    "AI Engineering",
+    "AI Evaluations & Observability"
+  ],
+  "skills": {
+    "agentic_ai_and_llms": [
+      "Agentic AI",
+      "Multi-Agent Systems",
+      "LangGraph",
+      "LangChain",
+      "Model Context Protocol (MCP)",
+      "Claude API",
+      "OpenAI API",
+      "Tool Calling",
+      "Prompt Engineering"
+    ],
+    "rag_and_retrieval": [
+      "Retrieval-Augmented Generation (RAG)",
+      "Qdrant",
+      "Vector Databases",
+      "OpenAI text-embedding-3",
+      "Semantic Search",
+      "Hybrid Retrieval"
+    ],
+    "evaluations_and_llmops": [
+      "AI Evaluations (Evals)",
+      "LangSmith",
+      "Promptfoo",
+      "LLM Observability & Tracing",
+      "Guardrails & AI Security",
+      "Latency & Cost Optimization"
+    ],
+    "backend_and_infrastructure": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "PostgreSQL",
+      "Prisma ORM",
+      "MySQL",
+      "Microservices",
+      "REST APIs"
+    ],
+    "ml_and_computer_vision": [
+      "Deep Learning",
+      "PyTorch",
+      "Vision Transformers (ViT)",
+      "Semantic Scene Segmentation",
+      "Amazon SageMaker"
+    ]
+  },
+  "experience": [
+    {
+      "role": "UAI Hawkathon 2026",
+      "organization": "Semantic Scene Segmentation",
+      "period": "May 2026",
+      "summary": "Secured 3rd place at UAI Hawkathon 2026 by developing an AI-powered off-road semantic scene segmentation system.",
+      "highlights": [
+        "Built a Vision Transformer-based solution using synthetic data to interpret complex off-road environments.",
+        "Achieved 79.4% pixel accuracy and 0.412 IoU with real-time segmentation visualization.",
+        "Collaborated on an end-to-end AI pipeline covering model training, evaluation, and deployment."
+      ],
+      "tech_stack": [
+        "Python",
+        "Computer Vision",
+        "Vision Transformers",
+        "Deep Learning",
+        "Semantic Segmentation"
+      ],
+      "proof_url": "https://www.linkedin.com/feed/update/urn:li:activity:7453473278272094208/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE_tu0MBLx8jtKoJunk5JZit9m5-A-spB9Q"
+    },
+    {
+      "role": "Generative AI Engineer",
+      "organization": "Jio Platforms Limited (JPL)",
+      "period": "Dec 2025 - Mar 2026",
+      "summary": "Production RAG & Intelligent Systems - Building scalable retrieval-augmented generation systems with low-latency search and reliable AI responses.",
+      "highlights": [
+        "Engineered production RAG pipelines using Qdrant, GPT-4, and text-embedding-3.",
+        "Processed 25,000 daily queries with under 0.8-second latency.",
+        "Improved customer satisfaction from 3.2 to 4.6/5.0, delivering $600K–$800K annual impact."
+      ],
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "Qdrant",
+        "GPT-4",
+        "RAG",
+        "Embeddings"
+      ],
+      "proof_url": "https://www.linkedin.com/in/pratham-harer-143112315/details/experience/"
+    }
+  ],
+  "education": {
+    "degree": "B.E. / B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)",
+    "institution": "Lokmanya Tilak College of Engineering",
+    "duration": "2023 – 2027",
+    "cgpa": "9.68",
+    "honors": [
+      "Ranked 1st in First Year Engineering (FE) CSE (AI & ML)",
+      "Ranked 1st in Second Year Engineering (SE) CSE (AI & ML)"
+    ]
+  },
+  "projects": [
+    {
+      "slug": "market-intelligence-agent",
+      "title": "AI Market Intelligence Agent",
+      "date": "2026-12-01",
+      "status": "active",
+      "featured": true,
+      "category": "AI Agents",
+      "tags": [
+        "AI Agents",
+        "Context.dev",
+        "Laya API",
+        "Langfuse"
+      ],
+      "highlight": "Multi-Agent Research | LangGraph, Gemini, Context.dev & Laya AI",
+      "description": "Autonomous multi-agent market intelligence platform that plans research tasks, crawls live web docs via Context.dev, evaluates impact with Laya AI, and streams cited executive dossiers in real time.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/market-intelligence-agent",
+      "live_url": "https://market-intelligence-agent-vert.vercel.app",
+      "github_url": "https://github.com/Pratham1603/market-intelligence-agent/",
+      "docs_url": null
+    },
+    {
+      "slug": "haulage-backend",
+      "title": "Haulage Backend 2026",
+      "date": "2026-09-28",
+      "status": "active",
+      "featured": true,
+      "category": "Protocol and Infrastructure",
+      "tags": [
+        "Protocol and Infrastructure",
+        "Automation and Workflow",
+        "AI Agents",
+        "Context & RAG",
+        "FastAPI"
+      ],
+      "highlight": "AI Routing Engine | Autonomous Logistics Platform",
+      "description": "A production-grade haulage and logistics backend with autonomous AI routing, real-time vehicle tracking, microservices, and Prisma PostgreSQL.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/haulage-backend",
+      "live_url": "https://github.com/Pratham1603/haulage-backend-2026",
+      "github_url": "https://github.com/Pratham1603/haulage-backend-2026",
+      "docs_url": null
+    },
+    {
+      "slug": "sezzle-ai",
+      "title": "Sezzle AI Customer Support Agent",
+      "date": "2026-09-15",
+      "status": "active",
+      "featured": true,
+      "category": "AI Agents",
+      "tags": [
+        "AI Agents",
+        "Context & RAG",
+        "Security and Evaluation",
+        "Automation and Workflow"
+      ],
+      "highlight": "RAG-Powered AI Agent | Intent Classification & Order Actions",
+      "description": "RAG-powered conversational AI agent for Sezzle BNPL with intent classification, agentic order actions, confidence scoring, and real-time analytics.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/sezzle-ai",
+      "live_url": "https://sezzle-ai-customer-support-agent.vercel.app/",
+      "github_url": "https://github.com/Pratham1603/sezzle-ai-customer-support-agent",
+      "docs_url": null
+    },
+    {
+      "slug": "fetchbean",
+      "title": "fetchbean",
+      "date": "2026-08-15",
+      "status": "active",
+      "featured": true,
+      "category": "Protocol and Infrastructure",
+      "tags": [
+        "Protocol and Infrastructure",
+        "AI Agents",
+        "Automation and Workflow",
+        "MCP",
+        "API"
+      ],
+      "highlight": "One key, 1,000+ agent tools | HTTP + hosted MCP",
+      "description": "One API key for 1,000+ tools across ~100 providers: managed web tools, live data, and connected accounts like GitHub, Slack...",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/fetchbean",
+      "live_url": "https://fetchbean.com",
+      "github_url": null,
+      "docs_url": "https://docs.fetchbean.com"
+    },
+    {
+      "slug": "indian-startup-funding-tracker",
+      "title": "Indian Startup Funding Tracker",
+      "date": "2026-08-01",
+      "status": "active",
+      "featured": true,
+      "category": "Automation and Workflow",
+      "tags": [
+        "Automation and Workflow",
+        "Context & RAG",
+        "Python",
+        "Streamlit"
+      ],
+      "highlight": "Weekly Funding Intelligence | Interactive Analytics & Leaderboards",
+      "description": "Interactive data analytics dashboard tracking Indian startup funding activity, investor rounds, and sector breakdowns updated weekly.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/indian-startup-funding-tracker",
+      "live_url": "https://github.com/Pratham1603/indian-startup-funding-tracker",
+      "github_url": "https://github.com/Pratham1603/indian-startup-funding-tracker",
+      "docs_url": null
+    },
+    {
+      "slug": "kay-ai",
+      "title": "Kay AI",
+      "date": "2026-07-20",
+      "status": "active",
+      "featured": true,
+      "category": "Automation and Workflow",
+      "tags": [
+        "AI Agents",
+        "Automation and Workflow"
+      ],
+      "highlight": "Founding Engineer | AI co-workers for insurance",
+      "description": "AI co-workers that automate client intake, carrier form submissions, and policy comparison for insurance brokerages...",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/kay-ai",
+      "live_url": "https://kay.ai",
+      "github_url": null,
+      "docs_url": null
+    },
+    {
+      "slug": "finsight-ai",
+      "title": "FinSight.AI",
+      "date": "2026-06-10",
+      "status": "active",
+      "featured": false,
+      "category": "Context & RAG",
+      "tags": [
+        "Context & RAG",
+        "AI Agents",
+        "Security and Evaluation",
+        "FastAPI"
+      ],
+      "highlight": "Financial AI Agents | Real-time Market Intelligence",
+      "description": "Real-time AI financial intelligence system with multi-agent SEC filings analysis, sentiment evaluation, and interactive market analytics.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/finsight-ai",
+      "live_url": "https://github.com/Pratham1603",
+      "github_url": "https://github.com/Pratham1603",
+      "docs_url": null
+    },
+    {
+      "slug": "krishimarg",
+      "title": "KrishiMarg",
+      "date": "2026-05-01",
+      "status": "active",
+      "featured": false,
+      "category": "Automation and Workflow",
+      "tags": [
+        "Automation and Workflow",
+        "Security and Evaluation",
+        "Computer Vision",
+        "Python"
+      ],
+      "highlight": "Computer Vision | Crop Disease Detection Platform",
+      "description": "AI-driven agricultural decision support platform leveraging computer vision and deep learning models for early crop disease detection.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/krishimarg",
+      "live_url": "https://github.com/Pratham1603",
+      "github_url": "https://github.com/Pratham1603",
+      "docs_url": null
+    },
+    {
+      "slug": "ltce-portal",
+      "title": "LTCE Academic Portal",
+      "date": "2026-04-15",
+      "status": "active",
+      "featured": false,
+      "category": "Protocol and Infrastructure",
+      "tags": [
+        "Protocol and Infrastructure",
+        "Automation and Workflow",
+        "FastAPI",
+        "MySQL"
+      ],
+      "highlight": "Full-Stack Portal | Academic Resource Management",
+      "description": "Comprehensive departmental management portal managing student records, attendance analytics, and faculty scheduling.",
+      "portfolio_url": "https://pratham-harer.is-an.ai/projects/ltce-portal",
+      "live_url": "https://github.com/Pratham1603",
+      "github_url": "https://github.com/Pratham1603",
+      "docs_url": null
+    }
+  ],
+  "achievements": [
+    "Ranked 1st twice in Engineering (First Year & Second Year) with a 9.68 CGPA at Lokmanya Tilak College of Engineering",
+    "3rd Place at UAI Hawkathon 2026 (May 2026) — Vision Transformer off-road semantic scene segmentation (79.4% pixel accuracy, 0.412 IoU)",
+    "Built production RAG pipelines at Jio Platforms Limited handling 25,000 queries/day in <0.8s latency and lifting CSAT from 3.2 to 4.6/5.0 ($600K–$800K annual impact)"
+  ],
+  "certifications": [
+    {
+      "title": "Certificate of Excellence — Rank 1 (1st Year)",
+      "issuer": "Lokmanya Tilak College of Engineering",
+      "issue_date": "2023 – 2024",
+      "status": "Rank 1",
+      "category": "Academic",
+      "credential_id": "LTCE-FE-RANK-1",
+      "verification_url": "https://pratham-harer.is-an.ai/images/certifications/ltce-rank-1-first-year.jpg",
+      "skills": [
+        "Rank 1",
+        "Academic Excellence",
+        "CSE (AI & ML)"
+      ]
+    },
+    {
+      "title": "Certificate of Excellence — Rank 1 (2nd Year)",
+      "issuer": "Lokmanya Tilak College of Engineering",
+      "issue_date": "2024 – 2025",
+      "status": "Rank 1",
+      "category": "Academic",
+      "credential_id": "LTCE-SE-RANK-1",
+      "verification_url": "https://pratham-harer.is-an.ai/images/certifications/ltce-rank-1-second-year.jpg",
+      "skills": [
+        "Rank 1",
+        "Academic Excellence",
+        "CSE (AI & ML)"
+      ]
+    },
+    {
+      "title": "Introduction to Model Context Protocol",
+      "issuer": "Claude Academy",
+      "issue_date": "December 1, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "b0eb8c08188525fcff628b0ba8e4c0f0",
+      "verification_url": "https://academy.claude.com/verify/b0eb8c08188525fcff628b0ba8e4c0f0",
+      "skills": [
+        "Model Context Protocol",
+        "MCP",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Model Context Protocol: Advanced topics",
+      "issuer": "Claude Academy",
+      "issue_date": "December 1, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "c6cfad76b12d135eb093e76899fad5a6",
+      "verification_url": "https://academy.claude.com/verify/c6cfad76b12d135eb093e76899fad5a6",
+      "skills": [
+        "Model Context Protocol",
+        "MCP",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Introduction to evals",
+      "issuer": "Claude Academy",
+      "issue_date": "December 2, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "a3d070491bc96506757963acde138173",
+      "verification_url": "https://academy.claude.com/verify/a3d070491bc96506757963acde138173",
+      "skills": [
+        "LLM Evals",
+        "Evaluation",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Tool use with the Messages API",
+      "issuer": "Claude Academy",
+      "issue_date": "December 3, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "0879ba12cd4188e887d7de0dee2de459",
+      "verification_url": "https://academy.claude.com/verify/0879ba12cd4188e887d7de0dee2de459",
+      "skills": [
+        "Tool Use",
+        "Messages API",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Claude Code in action",
+      "issuer": "Claude Academy",
+      "issue_date": "December 3, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "92cac1153acddfafe2120d3d89db30dc",
+      "verification_url": "https://academy.claude.com/verify/92cac1153acddfafe2120d3d89db30dc",
+      "skills": [
+        "Claude Code",
+        "Agentic Coding",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Building effective human-agent teams (beta)",
+      "issuer": "Claude Academy",
+      "issue_date": "December 3, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "8d04035cda86b0a7123d8acca0b0849e",
+      "verification_url": "https://academy.claude.com/verify/8d04035cda86b0a7123d8acca0b0849e",
+      "skills": [
+        "Human-Agent Teams",
+        "Multi-Agent Systems",
+        "Claude"
+      ]
+    },
+    {
+      "title": "AI Fluency for builders",
+      "issuer": "Claude Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "b93dffbfc71d8fbc7ffb88cb6a0f7243",
+      "verification_url": "https://academy.claude.com/verify/b93dffbfc71d8fbc7ffb88cb6a0f7243",
+      "skills": [
+        "AI Fluency",
+        "Claude",
+        "Builder Workflows"
+      ]
+    },
+    {
+      "title": "Claude 101",
+      "issuer": "Claude Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "GenAI",
+      "credential_id": "4eda112cb19b26368770a036f90049a8",
+      "verification_url": "https://academy.claude.com/verify/4eda112cb19b26368770a036f90049a8",
+      "skills": [
+        "Claude",
+        "Prompting",
+        "AI Workflows"
+      ]
+    },
+    {
+      "title": "Claude Platform 101",
+      "issuer": "Claude Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "GenAI",
+      "credential_id": "1cea6b3f546b1a315cfb2cac05d403b7",
+      "verification_url": "https://academy.claude.com/verify/1cea6b3f546b1a315cfb2cac05d403b7",
+      "skills": [
+        "Claude API",
+        "Anthropic Platform",
+        "SDK"
+      ]
+    },
+    {
+      "title": "Claude Code 101",
+      "issuer": "Claude Academy",
+      "issue_date": "December 5, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "34d0fe1377d6f985d39d02a13dce5326",
+      "verification_url": "https://academy.claude.com/verify/34d0fe1377d6f985d39d02a13dce5326",
+      "skills": [
+        "Claude Code",
+        "Agentic Coding",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Introduction to Claude Cowork",
+      "issuer": "Claude Academy",
+      "issue_date": "December 5, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "81b49678169b8fbd2103e97542e549ea",
+      "verification_url": "https://academy.claude.com/verify/81b49678169b8fbd2103e97542e549ea",
+      "skills": [
+        "Claude Cowork",
+        "Agentic Workflows",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Building with the Claude API",
+      "issuer": "Claude Academy",
+      "issue_date": "December 5, 2026",
+      "status": "Verified",
+      "category": "GenAI",
+      "credential_id": "473f87c2b206a217708640587fbca177",
+      "verification_url": "https://academy.claude.com/verify/473f87c2b206a217708640587fbca177",
+      "skills": [
+        "Claude API",
+        "Anthropic SDK",
+        "Tool Use"
+      ]
+    },
+    {
+      "title": "Deep Learning Specialization",
+      "issuer": "DeepLearning.AI",
+      "issue_date": "2024",
+      "status": "Verified",
+      "category": "Deep Learning",
+      "credential_id": "DLAI-DL-83921",
+      "verification_url": "https://coursera.org/verify/specialization",
+      "skills": [
+        "Deep Learning",
+        "PyTorch",
+        "Transformers"
+      ]
+    },
+    {
+      "title": "Design and Build Agentic Systems",
+      "issuer": "OpenAI Academy",
+      "issue_date": "December 3, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "006652ee-845c-406a-9c58-6b15a6655b1f",
+      "verification_url": "https://oaiacademy.credential.net/006652ee-845c-406a-9c58-6b15a6655b1f",
+      "skills": [
+        "Agentic Systems",
+        "Multi-Agent Routing",
+        "OpenAI API"
+      ]
+    },
+    {
+      "title": "Build with Retrieval-Augmented Generation",
+      "issuer": "OpenAI Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "RAG",
+      "credential_id": "11b1266b-8cfb-4a76-8bf7-a06f01ab4bed",
+      "verification_url": "https://oaiacademy.credential.net/11b1266b-8cfb-4a76-8bf7-a06f01ab4bed#acc.AVnefW3J",
+      "skills": [
+        "RAG",
+        "Retrieval Evaluation",
+        "OpenAI API"
+      ]
+    },
+    {
+      "title": "Evaluate AI Applications",
+      "issuer": "OpenAI Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "4d112be8-06fc-45c4-aac6-8529cb961814",
+      "verification_url": "https://oaiacademy.credential.net/4d112be8-06fc-45c4-aac6-8529cb961814",
+      "skills": [
+        "Evaluations",
+        "Promptfoo",
+        "OpenAI API"
+      ]
+    },
+    {
+      "title": "Optimize AI Application Performance",
+      "issuer": "OpenAI Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "ab2334e0-be14-4b69-9bdb-3a59651420c9",
+      "verification_url": "https://oaiacademy.credential.net/ab2334e0-be14-4b69-9bdb-3a59651420c9",
+      "skills": [
+        "Production Monitoring",
+        "Latency & Cost Optimization",
+        "OpenAI API"
+      ]
+    },
+    {
+      "title": "Fundamentals of Agents",
+      "issuer": "Hugging Face Agents Course",
+      "issue_date": "December 3, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "HF-AGENTS-UNIT1",
+      "verification_url": "https://pratham-harer.is-an.ai/images/certifications/huggingface-fundamentals-of-agents.png",
+      "skills": [
+        "AI Agents",
+        "Hugging Face",
+        "smolagents"
+      ]
+    },
+    {
+      "title": "Introduction to LangChain - Python",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "uoo7e7a3yc",
+      "verification_url": "https://academy.langchain.com/certificates/uoo7e7a3yc",
+      "skills": [
+        "LangChain",
+        "Python",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Introduction to LangGraph - Python",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "qg5wtyb9lr",
+      "verification_url": "https://academy.langchain.com/certificates/qg5wtyb9lr",
+      "skills": [
+        "LangGraph",
+        "Python",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Introduction to Deep Agents",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "rpylkbxmec",
+      "verification_url": "https://academy.langchain.com/certificates/rpylkbxmec",
+      "skills": [
+        "Deep Agents",
+        "LangGraph",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Improving Agents With Evals",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "dtpunoabc0",
+      "verification_url": "https://academy.langchain.com/certificates/dtpunoabc0",
+      "skills": [
+        "Agent Evals",
+        "LangSmith",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Introduction to LangSmith Agent Server",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "llnwrvulr2",
+      "verification_url": "https://academy.langchain.com/certificates/llnwrvulr2",
+      "skills": [
+        "LangSmith",
+        "Agent Server",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Monitoring Production Agents",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "7j1ugzx70y",
+      "verification_url": "https://academy.langchain.com/certificates/7j1ugzx70y",
+      "skills": [
+        "Observability",
+        "LangSmith",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Introduction to Agent Observability & Evaluations",
+      "issuer": "LangChain Academy",
+      "issue_date": "December 4, 2026",
+      "status": "Verified",
+      "category": "AI Agents",
+      "credential_id": "scxrenhq4r",
+      "verification_url": "https://academy.langchain.com/certificates/scxrenhq4r",
+      "skills": [
+        "Observability",
+        "Evaluations",
+        "LangSmith"
+      ]
+    },
+    {
+      "title": "Qdrant Beginner Certification",
+      "issuer": "Qdrant",
+      "issue_date": "December 2026",
+      "status": "Verified",
+      "category": "RAG",
+      "credential_id": "QDRANT-5C57A83E",
+      "verification_url": "https://train.qdrant.dev/certificate/QDRANT-5C57A83E",
+      "skills": [
+        "Qdrant",
+        "Vector Search",
+        "Embeddings"
+      ]
+    },
+    {
+      "title": "AWS Certified Machine Learning – Specialty",
+      "issuer": "Amazon Web Services",
+      "issue_date": "2024",
+      "status": "Verified",
+      "category": "Cloud ML",
+      "credential_id": "AWS-MLS-72018",
+      "verification_url": "https://aws.amazon.com/verification",
+      "skills": [
+        "AWS",
+        "Amazon SageMaker",
+        "MLOps"
+      ]
+    },
+    {
+      "title": "Certificate of Achievement — 3rd Position",
+      "issuer": "Universal AI University · UAi Hawkathon 2026",
+      "issue_date": "May 2026",
+      "status": "3rd Place",
+      "category": "Deep Learning",
+      "credential_id": "UAI-HAWK-3RD",
+      "verification_url": "https://pratham-harer.is-an.ai/images/certifications/uai-hawkathon-certificate.jpg",
+      "skills": [
+        "Vision Transformers",
+        "Semantic Segmentation",
+        "Deep Learning"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "ai-consulting",
+      "title": "AI Consulting",
+      "category": "Strategy and ROI",
+      "description": "Find out where AI agents will save you the most time and money, before you spend on building.",
+      "deliverables": [
+        "Review of your current processes and tools",
+        "Top 3 to 5 agent opportunities, ranked by ROI",
+        "Risk, cost, and timeline estimates",
+        "A clear roadmap you can act on"
+      ]
+    },
+    {
+      "id": "ai-agents",
+      "title": "AI Agents",
+      "category": "Autonomous Systems",
+      "description": "One working AI agent that handles a real task in your business, such as support, lead qualification, or invoice processing.",
+      "deliverables": [
+        "Agent that plans, decides, and uses your tools",
+        "Connected to your CRM, email, database, or Slack",
+        "Human approval for sensitive actions",
+        "Fixed scope and fixed price"
+      ]
+    },
+    {
+      "id": "rag-systems",
+      "title": "RAG Systems",
+      "category": "Knowledge Retrieval",
+      "description": "An assistant that answers questions from your own documents, wikis, and data, with sources shown.",
+      "deliverables": [
+        "Ingests PDFs, docs, websites, and databases",
+        "Accurate, grounded answers that cite sources",
+        "Works for staff, customers, or both",
+        "Permission-aware access to sensitive files"
+      ]
+    },
+    {
+      "id": "evaluation-security",
+      "title": "Evaluation & Security",
+      "category": "Auditing & Guardrails",
+      "description": "Already have an AI agent that fails unpredictably or worries your IT team? We find out why and fix it.",
+      "deliverables": [
+        "Test suite measuring real success rates",
+        "Failure analysis and prioritized fix list",
+        "Prompt-injection and data-leak testing",
+        "Guardrails and permission controls"
+      ]
+    },
+    {
+      "id": "llmops-deployment",
+      "title": "LLMOps & Deployment",
+      "category": "Production Scale",
+      "description": "Turn a working demo into a system your team can trust and your IT department will approve.",
+      "deliverables": [
+        "Cloud deployment (AWS, Azure, or GCP)",
+        "Monitoring, tracing, and cost tracking",
+        "Access controls and audit logs",
+        "Documentation and team handover"
+      ]
+    },
+    {
+      "id": "observability-monitoring",
+      "title": "Observability & Monitoring",
+      "category": "Continuous Reliability",
+      "description": "Keep your agents accurate, safe, and affordable as your business and the AI models change.",
+      "deliverables": [
+        "Monthly performance and quality reports",
+        "Prompt, model, and tool updates",
+        "Cost optimization and issue fixes",
+        "Small new features every month"
+      ]
+    }
+  ],
+  "links": {
+    "portfolio": "https://pratham-harer.is-an.ai/",
+    "resume": "https://pratham-harer.is-an.ai/resume.pdf",
+    "contact_page": "https://pratham-harer.is-an.ai/contact",
+    "public_contact_email": "prathamharer1603@gmail.com",
+    "github": "https://github.com/Pratham1603",
+    "linkedin": "https://www.linkedin.com/in/pratham-harer-143112315/",
+    "twitter": "https://x.com/HarerPrath74363",
+    "medium": "https://medium.com/@prathamharer1603"
+  },
+  "portfolio_pages": [
+    {
+      "name": "Home",
+      "url": "https://pratham-harer.is-an.ai/"
+    },
+    {
+      "name": "About",
+      "url": "https://pratham-harer.is-an.ai/about"
+    },
+    {
+      "name": "Experience",
+      "url": "https://pratham-harer.is-an.ai/experience"
+    },
+    {
+      "name": "Projects",
+      "url": "https://pratham-harer.is-an.ai/projects"
+    },
+    {
+      "name": "Certifications",
+      "url": "https://pratham-harer.is-an.ai/certifications"
+    },
+    {
+      "name": "Blogs",
+      "url": "https://pratham-harer.is-an.ai/blogs"
+    },
+    {
+      "name": "Services",
+      "url": "https://pratham-harer.is-an.ai/services"
+    },
+    {
+      "name": "Contact",
+      "url": "https://pratham-harer.is-an.ai/contact"
+    }
+  ]
+}
