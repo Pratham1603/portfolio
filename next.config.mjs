@@ -8,6 +8,15 @@ const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/faq",
+        destination: "/ai-engineer-guide",
+        statusCode: 301,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

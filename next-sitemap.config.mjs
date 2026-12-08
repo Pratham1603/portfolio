@@ -36,7 +36,7 @@ const config = {
   generateRobotsTxt: true,
   generateIndexSitemap: true,
   sitemapSize: 1000,
-  exclude: ['/404', '/500', '/_not-found'],
+  exclude: ['/404', '/500', '/_not-found', '/faq'],
   robotsTxtOptions: {
     policies: [
       { userAgent: 'Googlebot', allow: '/', disallow: ['/404'] },
@@ -55,10 +55,10 @@ const config = {
     ],
   },
   transform: async (config, urlPath) => {
-    const highPriorityPaths = new Set(['/', '/projects', '/blogs', '/about', '/experience', '/faq']);
+    const highPriorityPaths = new Set(['/', '/projects', '/blogs', '/about', '/experience', '/ai-engineer-guide']);
     const isHomePage = urlPath === '/';
     const reliableLastMod =
-      urlPath === '/faq'
+      urlPath === '/ai-engineer-guide'
         ? '2026-12-08T00:00:00.000Z'
         : projectLastModMap.get(urlPath) || new Date().toISOString();
 

@@ -11,6 +11,7 @@ interface SEOProps {
   canonicalPath?: string;
   type?: "website" | "article";
   schemaType?: "WebPage" | "ProfilePage" | "CollectionPage";
+  includeDefaultKeywords?: boolean;
   noindex?: boolean;
   nofollow?: boolean;
 }
@@ -60,6 +61,7 @@ const SEO: React.FC<SEOProps> = (props: SEOProps) => {
     canonicalPath,
     type = "website",
     schemaType = "WebPage",
+    includeDefaultKeywords = true,
     noindex = false,
     nofollow = false,
   } = props;
@@ -69,7 +71,11 @@ const SEO: React.FC<SEOProps> = (props: SEOProps) => {
       ? title
       : `${title} | ${SITE_NAME}`
     : DEFAULT_TITLE;
-  const resolvedKeywords = keywords ? `${keywords}, ${defaultKeywords}` : defaultKeywords;
+  const resolvedKeywords = keywords
+    ? includeDefaultKeywords
+      ? `${keywords}, ${defaultKeywords}`
+      : keywords
+    : defaultKeywords;
   const resolvedImage = toAbsoluteUrl(image) || DEFAULT_IMAGE;
   const currentPath = canonicalPath || sanitizePath(router.asPath || "/");
   const canonicalUrl = toAbsoluteUrl(currentPath) || SITE_URL;

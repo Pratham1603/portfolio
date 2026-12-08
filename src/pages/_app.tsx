@@ -104,8 +104,8 @@ export default function App({ Component, pageProps }: AppPropsWithLayout) {
         <meta key="og:locale" property="og:locale" content="en_US" />
 
         <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:creator" content={siteConfig.seo.twitterHandle} />
-        <meta name="twitter:site" content={siteConfig.seo.twitterHandle} />
+        <meta key="twitter:creator" name="twitter:creator" content={siteConfig.seo.twitterHandle} />
+        <meta key="twitter:site" name="twitter:site" content={siteConfig.seo.twitterHandle} />
         <meta key="twitter:title" name="twitter:title" content={metadata.title} />
         <meta key="twitter:description" name="twitter:description" content={metadata.description} />
         <meta key="twitter:image" name="twitter:image" content={DEFAULT_IMAGE} />
