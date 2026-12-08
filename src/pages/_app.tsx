@@ -15,6 +15,7 @@ import { PostHogProvider } from "posthog-js/react";
 import { ThemeProvider } from "next-themes";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import GlobalCommandPalette from "@/components/Common/GlobalCommandPalette";
+import GlobalClickSound from "@/components/Common/GlobalClickSound";
 import { siteConfig } from "@/config/site.config";
 
 const inter = Inter({
@@ -142,6 +143,7 @@ export default function App({ Component, pageProps }: AppPropsWithLayout) {
                 <Component {...pageProps} />
               )}
               <GlobalCommandPalette />
+              <GlobalClickSound />
             </div>
           </TooltipProvider>
         </ThemeProvider>
