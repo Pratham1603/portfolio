@@ -284,7 +284,7 @@ export default function FaqPage() {
             If you prefer to learn by watching, this video walks through the AI engineer roadmap and
             the skills to build first.
           </p>
-          <div className="relative my-6 aspect-video w-full overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800">
+          <div className="relative z-0 isolate my-6 aspect-video w-full overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800">
             <iframe
               src="https://www.youtube-nocookie.com/embed/aAItDrJ8-rE"
               title="How to Become an AI Engineer roadmap video"
