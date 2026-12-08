@@ -156,7 +156,7 @@ export default function FaqPage() {
         />
       </Head>
 
-      <main className="mx-auto w-full max-w-3xl space-y-6">
+      <main className="mx-auto w-full min-w-0 max-w-[calc(100vw-4rem)] min-[640px]:max-w-[calc(100vw-5rem)] min-[680px]:max-w-3xl space-y-6">
         <header className="border-b border-neutral-200 dark:border-neutral-800 pb-3 text-sm text-neutral-500 dark:text-neutral-400">
           <Link
             href="/"
@@ -167,7 +167,7 @@ export default function FaqPage() {
           / AI engineer guide
         </header>
 
-        <article className="prose max-w-none">
+        <article className="prose w-full min-w-0 max-w-full">
           <h1 className="!mt-2 !border-b-0 !pb-0 text-2xl sm:text-4xl font-bold tracking-tight text-primary dark:text-white">
             AI engineer guide: how to become an AI engineer in India
           </h1>
@@ -408,7 +408,7 @@ export default function FaqPage() {
               className="w-full max-w-full h-auto"
             />
           </figure>
-          <div className="my-6 w-full overflow-x-auto">
+          <div className="my-6 w-full max-w-full overflow-x-auto">
             <table className="!my-0 min-w-[420px]">
               <thead>
                 <tr>
