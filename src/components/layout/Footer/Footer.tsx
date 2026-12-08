@@ -35,6 +35,13 @@ const Footer = (
           <span>
             © {new Date().getFullYear()}
           </span>
+          <span aria-hidden="true">|</span>
+          <Link
+            href="/faq"
+            className="text-gray-700 dark:text-neutral-300 hover:text-gray-800 dark:hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-500 dark:focus-visible:ring-neutral-400 focus-visible:ring-offset-2 rounded-xs transition-colors duration-300 ease-in-out"
+          >
+            FAQ
+          </Link>
         </div>
 
         <div className='flex items-center gap-3'>

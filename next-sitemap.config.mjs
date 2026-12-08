@@ -55,9 +55,12 @@ const config = {
     ],
   },
   transform: async (config, urlPath) => {
-    const highPriorityPaths = new Set(['/', '/projects', '/blogs', '/about', '/experience']);
+    const highPriorityPaths = new Set(['/', '/projects', '/blogs', '/about', '/experience', '/faq']);
     const isHomePage = urlPath === '/';
-    const reliableLastMod = projectLastModMap.get(urlPath) || new Date().toISOString();
+    const reliableLastMod =
+      urlPath === '/faq'
+        ? '2026-12-08T00:00:00.000Z'
+        : projectLastModMap.get(urlPath) || new Date().toISOString();
 
     return {
       loc: urlPath,
