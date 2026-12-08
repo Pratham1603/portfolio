@@ -8,6 +8,8 @@ import {
   ArrowUpRight,
   Award,
   BookOpen,
+  Bot,
+  Braces,
   Briefcase,
   Check,
   Clock,
@@ -15,6 +17,7 @@ import {
   Copy,
   FileText,
   FolderKanban,
+  Globe,
   Home,
   LayoutPanelTop,
   Link2,
@@ -22,6 +25,7 @@ import {
   Moon,
   PanelBottom,
   Search,
+  ShieldCheck,
   Sun,
   User,
 } from "lucide-react";
@@ -428,6 +432,55 @@ export default function GlobalCommandPalette() {
                     </CommandGroup>
                   </>
                 )}
+
+                <CommandSeparator className="my-1 bg-black/[0.07] dark:bg-white/[0.1]" />
+                <CommandGroup heading="SEO & AI Profiles">
+                  <CommandItem
+                    value="Sitemap xml search index"
+                    onSelect={() => openExternal("/sitemap.xml")}
+                    className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                  >
+                    <Globe className="h-4 w-4 opacity-80" />
+                    <span>Sitemap</span>
+                    <CommandShortcut>XML</CommandShortcut>
+                  </CommandItem>
+                  <CommandItem
+                    value="Robots.txt crawler policy"
+                    onSelect={() => openExternal("/robots.txt")}
+                    className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                  >
+                    <ShieldCheck className="h-4 w-4 opacity-80" />
+                    <span>Robots.txt</span>
+                    <CommandShortcut>TXT</CommandShortcut>
+                  </CommandItem>
+                  <CommandItem
+                    value="LLMs.txt AI agent guide markdown"
+                    onSelect={() => openExternal("/llms.txt")}
+                    className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                  >
+                    <Bot className="h-4 w-4 opacity-80" />
+                    <span>LLMs.txt</span>
+                    <CommandShortcut>MD</CommandShortcut>
+                  </CommandItem>
+                  <CommandItem
+                    value="Full AI profile llms-full.txt markdown"
+                    onSelect={() => openExternal("/llms-full.txt")}
+                    className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                  >
+                    <FileText className="h-4 w-4 opacity-80" />
+                    <span>Full AI profile</span>
+                    <CommandShortcut>MD</CommandShortcut>
+                  </CommandItem>
+                  <CommandItem
+                    value="Candidate JSON machine readable profile candidate-profile.json"
+                    onSelect={() => openExternal("/candidate-profile.json")}
+                    className="rounded-lg px-2.5 py-2 data-[selected=true]:bg-black/[0.06] dark:data-[selected=true]:bg-white/[0.09] data-[selected=true]:text-inherit"
+                  >
+                    <Braces className="h-4 w-4 opacity-80" />
+                    <span>Candidate JSON</span>
+                    <CommandShortcut>JSON</CommandShortcut>
+                  </CommandItem>
+                </CommandGroup>
               </CommandList>
 
               {/* Frosted footer keyboard hint bar */}
