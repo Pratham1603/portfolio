@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "description": "Machine-readable candidate profile for search engines, AI agents, and recruiter sourcing systems.",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "identity": {
     "name": "Pratham Harer",
     "primary_role": "AI Agent Engineer",
